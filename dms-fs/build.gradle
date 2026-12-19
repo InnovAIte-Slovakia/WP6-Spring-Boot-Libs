@@ -1,0 +1,18 @@
+plugins {
+    id 'io.freefair.lombok'
+}
+
+apply plugin: 'groovy'
+
+dependencies{
+    api project(":interfaces")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+test {
+    useJUnitPlatform()
+}

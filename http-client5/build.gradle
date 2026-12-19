@@ -1,0 +1,25 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+
+    api project(":core")
+
+    api group: 'org.apache.httpcomponents.client5', name: 'httpclient5', version: project.httpclient5Version
+
+//    implementation group: 'org.zalando', name: 'logbook-httpclient5', version: '3.3.0'
+
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

@@ -1,0 +1,14 @@
+import = [ import : 'm2', exclude: ['a', 'c.b' ] ]
+
+a = [1, 2, 3]
+b = [1:'a', 2:'b', 'x':'y']
+
+c.a = 'q'
+
+c.c = '2'
+
+search {
+	default = "b"
+	report = "2"
+	y = "6"
+}

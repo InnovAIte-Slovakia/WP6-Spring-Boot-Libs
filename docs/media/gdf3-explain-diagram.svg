@@ -1,0 +1,2126 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1587"
+   height="1122"
+   viewBox="0 0 1587 1122"
+   version="1.1"
+   id="svg231"
+   sodipodi:docname="GDF3_Explain_diagram.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview231"
+     pagecolor="#1c0049"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.71"
+     inkscape:cx="861.26761"
+     inkscape:cy="469.01408"
+     inkscape:window-width="2277"
+     inkscape:window-height="1405"
+     inkscape:window-x="438"
+     inkscape:window-y="30"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg231"
+     showguides="true" />
+  <defs
+     id="defs231">
+    <linearGradient
+       id="swatch420"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop420" />
+    </linearGradient>
+    <rect
+       x="148.51817"
+       y="447.18657"
+       width="114.24474"
+       height="93.027862"
+       id="rect248" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="851.02584 : 655.92212 : 1"
+       inkscape:vp_y="0 : 560.04641 : 0"
+       inkscape:vp_z="-1808.5089 : -349.82103 : 1"
+       inkscape:persp3d-origin="241.39274 : -454.54968 : 1"
+       id="perspective248" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="-544.94395 : 346.04549 : 1"
+       inkscape:vp_y="0 : 2799.6719 : 0"
+       inkscape:vp_z="2154.2792 : 346.04549 : 1"
+       inkscape:persp3d-origin="804.66761 : -177.49315 : 1"
+       id="perspective236" />
+    <meshgradient
+       inkscape:collect="always"
+       id="meshgradient268"
+       gradientUnits="userSpaceOnUse"
+       x="-1.9277463"
+       y="2.2379863">
+      <meshrow
+         id="meshrow268">
+        <meshpatch
+           id="meshpatch268">
+          <stop
+             path="c 530.241,0  1060.48,0  1590.72,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop268" />
+          <stop
+             path="c 0,373.712  0,747.425  0,1121.14"
+             style="stop-color:#e2e3db;stop-opacity:1"
+             id="stop269" />
+          <stop
+             path="c -530.241,0  -1060.48,0  -1590.72,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop270" />
+          <stop
+             path="c 0,-373.712  0,-747.425  0,-1121.14"
+             style="stop-color:#e2e3db;stop-opacity:1"
+             id="stop271" />
+        </meshpatch>
+      </meshrow>
+    </meshgradient>
+  </defs>
+  <rect
+     style="fill:url(#meshgradient268);stroke-width:0.884356;fill-opacity:1"
+     id="rect234"
+     width="1590.7236"
+     height="1121.1375"
+     x="-1.9277463"
+     y="2.2379863" />
+  <g
+     id="g234-2-1-4-6-2-8-4-3-5"
+     transform="translate(1256.7319,704.0933)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#ffb380;stroke-width:0.58953"
+       id="rect233-0-5-5-6-1-0-7-1-7"
+       width="185.27513"
+       height="49.490307"
+       x="62.328724"
+       y="196.11882" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:168.638;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0-3-1-5-6-6-9"
+       transform="translate(-5.9405941,9.5049505)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan4">OPEN TELEMETRY</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text292-2-9-2-4-4"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan5">
+</tspan></text>
+    <g
+       id="g234-2-1-4-6-2-8-4-3-3"
+       transform="translate(0.57576364,65.030324)"
+       style="fill:#c8b7b7">
+      <rect
+         style="fill:#abc837;stroke-width:0.58953"
+         id="rect233-0-5-5-6-1-0-7-1-1"
+         width="185.27513"
+         height="49.490307"
+         x="62.328724"
+         y="198.11882" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:168.638;display:inline;fill:#000000;stroke-width:1.00157"
+         x="80.274536"
+         y="214.59264"
+         id="text234-4-9-0-3-1-5-6-6-0"
+         transform="translate(-5.9405941,11.504951)"><tspan
+           x="80.274536"
+           y="214.59264"
+           id="tspan6">DATABASE INITIALIZATION</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+         x="80.274536"
+         y="214.59264"
+         id="text292-2-9-2-4-7"><tspan
+           x="80.274536"
+           y="214.59264"
+           id="tspan9">
+</tspan></text>
+      <g
+         id="g234-2-1-4-6-2-8-4-3-38"
+         transform="translate(-3.64e-5,71.848509)"
+         style="fill:#c8b7b7">
+        <rect
+           style="fill:#c8b7c4;stroke-width:0.58953"
+           id="rect233-0-5-5-6-1-0-7-1-2"
+           width="185.27513"
+           height="49.490307"
+           x="62.328724"
+           y="192.11882" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:168.638;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-4-9-0-3-1-5-6-6-4"
+           transform="translate(-5.9405941,5.5049505)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan10">TESTING</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text292-2-9-2-4-79"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan11">
+</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g
+     id="g234-2-1-4-6-2-8-4-3"
+     transform="translate(1257.6107,639.3963)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#decd87;stroke-width:0.58953"
+       id="rect233-0-5-5-6-1-0-7-1"
+       width="185.27513"
+       height="49.490307"
+       x="62.328724"
+       y="192.11882" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:168.638;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0-3-1-5-6-6"
+       transform="translate(-5.9405941,-0.4950495)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan12">CLUSTER AND HIGH </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan13">AVAILABILITY
+</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text292-2-9-2-4"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan14">
+</tspan></text>
+  </g>
+  <g
+     id="g234-2-1-4-6-2-8-4"
+     transform="translate(1058.3077,841.54785)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#c4c8b7;stroke-width:0.58953"
+       id="rect233-0-5-5-6-1-0-7"
+       width="185.27513"
+       height="49.490307"
+       x="62.328724"
+       y="192.11882" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:168.638;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0-3-1-5-6"
+       transform="translate(0.0594059,5.5049505)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan15">MAIL INTEGRATION
+</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text292-2-9-2"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan16">
+</tspan></text>
+  </g>
+  <g
+     id="g234-2-1-4-6-2-8"
+     transform="translate(1060.0652,744.85088)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#ffeeaa;stroke-width:0.783294"
+       id="rect233-0-5-5-6-1-0"
+       width="185.27513"
+       height="87.369095"
+       x="62.328724"
+       y="192.11882" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:168.638;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0-3-1-5"
+       transform="translate(-5.9405941,-0.4950495)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan17">REST INTEGRATION
+</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan18">
+</tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan19">FRAMEWORK CAN BE </tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan226">CONFIGURED TO INTEGRATE </tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan227">VIA REST</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text292-2-9"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan228">
+</tspan></text>
+  </g>
+  <g
+     id="g234-2-1-4-6-2"
+     transform="translate(1060.5134,640.56539)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#87cdde;stroke-width:0.783294"
+       id="rect233-0-5-5-6-1"
+       width="186.03271"
+       height="93.429718"
+       x="62.328724"
+       y="192.11882" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0-3-1"
+       transform="translate(-5.9405941,-0.4950495)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan229">REPORTING AND PRINTOUTS
+</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan230">
+</tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan231">EXCEL REPORTS
+</tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan232">DATA PREPARATION EXTRACTS
+</tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan233">PRINTOUT TEMPLATES</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text292-2"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan235">
+</tspan></text>
+  </g>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.601802;stroke-width:1.1134"
+     id="path248-9-0-92"
+     cx="-489.87848"
+     cy="988.93823"
+     rx="155.02023"
+     ry="126.03937"
+     transform="matrix(0.96234154,-0.27184325,0.79216945,0.61030121,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-04"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.8662259,-0.74895793,0,0.93311296,-147.4396,264.99598)" />
+  <g
+     id="g250-2-2"
+     transform="translate(197.26142,348.13996)">
+    <g
+       id="g249-9-9-6"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-1-96"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#ffeeaa;stroke-width:0.589426"
+           id="rect233-7-44-7-4-4-8"
+           width="234.09135"
+           height="325.91165"
+           x="49.354584"
+           y="183.51826" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:225.818;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-1-2"
+           transform="translate(-21.291989,-9.0180879)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan236">AUTHORIZATION FRAMEWORK
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan237">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan238">OPERATES ACROSS MULTIPLE LAYERS </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan239">WITH PROGRESSIVE FILTERING:
+</tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan240">
+</tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan241">CONTROLLER LAYER: USING TOKEN </tspan><tspan
+             x="80.274536"
+             y="294.59289"
+             id="tspan242">LITERALS TO REJECT UNAUTHORIZED </tspan><tspan
+             x="80.274536"
+             y="307.92627"
+             id="tspan243">REQUESTS
+</tspan><tspan
+             x="80.274536"
+             y="321.25964"
+             id="tspan244">
+</tspan><tspan
+             x="80.274536"
+             y="334.59302"
+             id="tspan245">REPOSITORY LAYER: SECURITY FILTERS </tspan><tspan
+             x="80.274536"
+             y="347.92639"
+             id="tspan246">INJECTED INTO QUERIES, FILTERING </tspan><tspan
+             x="80.274536"
+             y="361.25976"
+             id="tspan247">INACCESSIBLE ENTITIES
+</tspan><tspan
+             x="80.274536"
+             y="374.59314"
+             id="tspan248">
+</tspan><tspan
+             x="80.274536"
+             y="387.92651"
+             id="tspan249">ENTITY/MODEL LAYER: PROPERTY-LEVEL </tspan><tspan
+             x="80.274536"
+             y="401.25989"
+             id="tspan250">PERMISSIONS EVALUATED DURING </tspan><tspan
+             x="80.274536"
+             y="414.59326"
+             id="tspan251">CREATE/UPDATE/READ OPERATIONS
+</tspan><tspan
+             x="80.274536"
+             y="427.92664"
+             id="tspan252">
+</tspan><tspan
+             x="80.274536"
+             y="441.26001"
+             id="tspan253">WORKFLOW LAYER: TRANSITION </tspan><tspan
+             x="80.274536"
+             y="454.59338"
+             id="tspan254">PERMISSIONS EVALUATED ON STATE </tspan><tspan
+             x="80.274536"
+             y="467.92676"
+             id="tspan255">CHANGES
+</tspan><tspan
+             x="80.274536"
+             y="481.26013"
+             id="tspan256">
+</tspan><tspan
+             x="80.274536"
+             y="494.59351"
+             id="tspan257">BUSINESS CODE: OPTIONAL EXPLICIT </tspan><tspan
+             x="80.274536"
+             y="507.92688"
+             id="tspan258">PERMISSION CHECKS</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g
+     id="g234-5-5-6-6"
+     transform="translate(-34.701962,442.69686)"
+     style="fill:#916f7c">
+    <g
+       id="g234-5-9-9-3"
+       transform="translate(477.76606,99.57825)"
+       style="fill:#c8b7b7">
+      <rect
+         style="fill:#abc837;stroke-width:0.699959"
+         id="rect233-7-4-4-5"
+         width="149.51256"
+         height="115.93056"
+         x="-139.70074"
+         y="83.50927" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:145.973;display:inline;fill:#1a1a1a;stroke-width:1.00157"
+         x="80.274536"
+         y="214.59264"
+         id="text234-5-9-7-5"
+         transform="translate(-205.64448,-107.94181)"><tspan
+           x="80.274536"
+           y="214.59264"
+           id="tspan259">SECURITY MODEL </tspan><tspan
+           x="80.274536"
+           y="227.92601"
+           id="tspan260">COMPONENTS
+</tspan><tspan
+           x="80.274536"
+           y="241.25938"
+           id="tspan261">
+</tspan><tspan
+           x="80.274536"
+           y="254.59276"
+           id="tspan262">SECURITY TOKENS
+</tspan><tspan
+           x="80.274536"
+           y="267.92615"
+           id="tspan263">SECURITY ACTIVITIES
+</tspan><tspan
+           x="80.274536"
+           y="281.25952"
+           id="tspan264">SECURITY ROLES
+</tspan><tspan
+           x="80.274536"
+           y="294.59289"
+           id="tspan265">TOKEN PREDICATES</tspan></text>
+    </g>
+    <rect
+       style="fill:#666666;stroke-width:0.589426"
+       id="rect233-7-44-7-32"
+       width="142.85504"
+       height="39.359306"
+       x="124.34395"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#ffffff;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3-2-45"
+       transform="translate(90.410853,-2.9328165)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan266">SECURITY</tspan></text>
+  </g>
+  <g
+     id="g250-30"
+     transform="translate(-5.5303259,306.18307)">
+    <g
+       id="g249-9-97"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-3"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#afc6e9;stroke-width:1.39833"
+           id="rect233-7-44-7-4-5"
+           width="123.34898"
+           height="153.26662"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:105.218;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-2"
+           transform="translate(23.204363,-8.7981066)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan267">AUTHENTICATION
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan268">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan269">BASED ON SPRING </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan270">SECURITY WITH </tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan271">EXTENSIBLE USER </tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan272">REPOSITORY </tspan><tspan
+             x="80.274536"
+             y="294.59289"
+             id="tspan273">MODELS. USERS </tspan><tspan
+             x="80.274536"
+             y="307.92627"
+             id="tspan274">ARE IDENTIFIED </tspan><tspan
+             x="80.274536"
+             y="321.25964"
+             id="tspan275">BY BOTH INTERNAL </tspan><tspan
+             x="80.274536"
+             y="334.59302"
+             id="tspan277">CODE AND LOGIN</tspan></text>
+      </g>
+    </g>
+  </g>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.52973;stroke-width:1.07347"
+     id="path248-9-0"
+     cx="-302.03073"
+     cy="706.1618"
+     rx="154.60574"
+     ry="117.47849"
+     transform="matrix(0.97729872,-0.21186604,0.86079814,0.50894653,0,0)" />
+  <g
+     id="g249"
+     transform="translate(-63.076923)"
+     style="fill:#916f7c" />
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.571171;stroke-width:1.07361"
+     id="path248-9-5"
+     cx="781.05518"
+     cy="685.53967"
+     rx="152.46631"
+     ry="119.15746"
+     transform="matrix(0.97135381,-0.2376379,0.83183424,0.55502414,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-9-2"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.779972,-0.71434232,0,0.88998601,882.70181,-246.23403)" />
+  <g
+     id="g234-5-5"
+     transform="translate(1072.8569,-31.228674)"
+     style="fill:#afc6e9">
+    <rect
+       style="fill:#afc6e9;stroke-width:0.839407"
+       id="rect233-7-44"
+       width="172.50621"
+       height="66.103493"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3"
+       transform="translate(26.744186,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan278">METADATA SERVES AS </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan279">DOCUMENTATION OF SYSTEM </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan280">BEHAVIOR</tspan></text>
+  </g>
+  <g
+     id="g234-2-1-4"
+     transform="translate(1314.9493,-37.673123)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#f4eed7;stroke-width:0.783294"
+       id="rect233-0-5-5"
+       width="152.63188"
+       height="62.451626"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:136.407;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan281">EXPECTED BEHAVIOR IS </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan282">WELL DOCUMENTED AND </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan283">INSTANTLY VISIBLE</tspan></text>
+  </g>
+  <g
+     id="g234-5-5-7"
+     transform="translate(1142.9086,53.934596)"
+     style="fill:#b7c8c4">
+    <rect
+       style="fill:#de87aa;stroke-width:0.74822"
+       id="rect233-7-44-4"
+       width="172.50621"
+       height="52.52153"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3-9"
+       transform="translate(26.744186,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan284">METADATA DRIVES THE </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan285">RUNTIME BEHAVIOR</tspan></text>
+  </g>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.506306;stroke-width:0.869849"
+     id="path248"
+     cx="13.363087"
+     cy="297.97079"
+     rx="117.27191"
+     ry="101.69167"
+     transform="matrix(0.94582568,-0.32467488,0.73000601,0.68344073,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-5"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.6773684,-0.67316522,0,0.83868421,-138.58002,-223.6494)" />
+  <g
+     id="g234-5"
+     transform="translate(-13.458772,-54.684554)">
+    <rect
+       style="fill:#ffe680;stroke-width:0.829527"
+       id="rect233-7"
+       width="182.95387"
+       height="60.869827"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:145.973;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5"
+       transform="translate(26.744186,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan286">APPLICATION STATE AND </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan287">BEHAVIOR SPECIFIED VIA </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan288">METADATA</tspan></text>
+  </g>
+  <rect
+     style="fill:#008080;stroke-width:2.23783"
+     id="rect233-5"
+     width="1590.9031"
+     height="45.39222"
+     x="-1.6734676"
+     y="-1.7551001" />
+  <text
+     x="107.68223"
+     y="29.755102"
+     font-family="Menlo, monospace"
+     font-size="22"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#1A237E"
+     id="text1"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#ffffff">GDF3 FRAMEWORK</text>
+  <text
+     x="233.20908"
+     y="27.658651"
+     font-family="Menlo, monospace"
+     font-size="14px"
+     font-weight="bold"
+     fill="#37474F"
+     id="text2"
+     style="fill:#ffffff">FRAMEWORK FOR DECLARATIVE, WORKFLOW-DRIVEN ENTERPRISE APPLICATIONS</text>
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.8662259,-0.74895793,0,0.93311296,-153.63493,-41.434143)" />
+  <g
+     id="g250-2"
+     transform="translate(238.12247,14.685631)">
+    <g
+       id="g249-9-9"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-1"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#ffeeaa;stroke-width:0.589426"
+           id="rect233-7-44-7-4-4"
+           width="176.31357"
+           height="108.68943"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:164.151;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-1"
+           transform="translate(20.930233,-2.9069768)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan289">WORKFLOW MODELS
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan290">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan291">DECLARATIVE WORKFLOW </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan292">DEFINITIONS WITH SUPPORT </tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan293">FOR STATES, TRANSITIONS, </tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan294">PERMISSIONS, AND RULES</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g
+     id="g234-5-5-6"
+     transform="translate(-40.8973,136.26674)"
+     style="fill:#916f7c">
+    <g
+       id="g234-5-9-9"
+       transform="translate(231.05553,12.07825)"
+       style="fill:#c8b7b7">
+      <rect
+         style="fill:#abc837;stroke-width:0.699959"
+         id="rect233-7-4-4"
+         width="149.10771"
+         height="53.177521"
+         x="92.68792"
+         y="187.96271" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:145.973;display:inline;fill:#1a1a1a;stroke-width:1.00157"
+         x="80.274536"
+         y="214.59264"
+         id="text234-5-9-7"
+         transform="translate(26.744186,-3.4883721)"><tspan
+           x="80.274536"
+           y="214.59264"
+           id="tspan295">CUSTOM GROOVY GDF3 </tspan><tspan
+           x="80.274536"
+           y="227.92601"
+           id="tspan296">BUILDERS</tspan></text>
+    </g>
+    <rect
+       style="fill:#666666;stroke-width:0.589426"
+       id="rect233-7-44-7"
+       width="142.85504"
+       height="39.359306"
+       x="123.38099"
+       y="186.97261" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#ffffff;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3-2"
+       transform="translate(60.407552,-4.4784711)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan297">THE BUSINESS CORE</tspan></text>
+  </g>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.481081;stroke-width:1.12447"
+     id="path248-9"
+     cx="375.61328"
+     cy="509.86938"
+     rx="159.52444"
+     ry="124.9297"
+     transform="matrix(0.97090543,-0.23946324,0.8297461,0.55814103,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-9"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.779972,-0.71434232,0,0.88998601,348.402,-243.35731)" />
+  <g
+     id="g234"
+     transform="translate(19.27523,-109.16816)">
+    <rect
+       style="fill:#666666;stroke-width:0.693009"
+       id="rect233"
+       width="184.11667"
+       height="37.614017"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234"><tspan
+         sodipodi:role="line"
+         id="tspan234"
+         x="80.274536"
+         y="214.59264">DECLARATIVE CONFIGURATION</tspan></text>
+  </g>
+  <g
+     id="g234-9-2"
+     transform="translate(1093.7418,-101.94775)">
+    <rect
+       style="fill:#666666;stroke-width:0.637886"
+       id="rect233-56-9"
+       width="155.99167"
+       height="37.614017"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-2-7"><tspan
+         sodipodi:role="line"
+         id="tspan234-8-5"
+         x="80.274536"
+         y="214.59264">INSTANT TRANSPARENCY</tspan></text>
+  </g>
+  <g
+     id="g234-9"
+     transform="translate(507.84175,-101.70502)">
+    <rect
+       style="fill:#666666;stroke-width:0.745883"
+       id="rect233-56"
+       width="213.28334"
+       height="37.614017"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-2"><tspan
+         sodipodi:role="line"
+         id="tspan234-8"
+         x="80.274536"
+         y="214.59264">STRICT SEPARATION OF CONCERNS</tspan></text>
+  </g>
+  <g
+     id="g234-2"
+     transform="translate(217.91871,-42.424507)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#f4eed7;stroke-width:1.22728"
+       id="rect233-0"
+       width="184.11667"
+       height="117.96603"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:166.705;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan298">FRAMEWORK AUTONOMOUSLY </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan299">RESOLVES THESE </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan300">DECLARATIONS INTO </tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan301">IMPERATIVE EXECUTION </tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan302">ROUTINES, DYNAMICALLY </tspan><tspan
+         x="80.274536"
+         y="281.25952"
+         id="tspan303">MANAGING IMPLEMENTATION </tspan><tspan
+         x="80.274536"
+         y="294.59289"
+         id="tspan304">DETAILS</tspan></text>
+  </g>
+  <g
+     id="g234-0"
+     transform="translate(-8.7503646,18.274302)">
+    <rect
+       style="fill:#eef4d7;stroke-width:0.693009"
+       id="rect233-9"
+       width="100.39574"
+       height="34.125641"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-3"><tspan
+         sodipodi:role="line"
+         id="tspan234-00"
+         x="80.274536"
+         y="214.59264">DATA MODELS</tspan></text>
+  </g>
+  <rect
+     style="fill:#eef4d7;stroke-width:0.693009"
+     id="rect233-9-3"
+     width="100.39574"
+     height="34.125641"
+     x="174.77478"
+     y="211.72537" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.00157"
+     x="188.54744"
+     y="234.02972"
+     id="text234-3-0"><tspan
+       sodipodi:role="line"
+       id="tspan234-00-5"
+       x="188.54744"
+       y="234.02972">CONSTRAINTS</tspan></text>
+  <g
+     id="g236"
+     transform="translate(59.286397,-0.879261)">
+    <g
+       id="g234-0-1"
+       transform="translate(-3.94374,62.82798)">
+      <rect
+         style="fill:#eef4d7;stroke-width:0.693009"
+         id="rect233-9-7"
+         width="128.30272"
+         height="34.125641"
+         x="68.269318"
+         y="192.61388" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.00157"
+         x="80.274536"
+         y="214.59264"
+         id="text234-3-4"><tspan
+           sodipodi:role="line"
+           id="tspan234-00-51"
+           x="80.274536"
+           y="214.59264">TRANSITION LOGIC</tspan></text>
+    </g>
+  </g>
+  <g
+     id="g234-5-9"
+     transform="translate(570.71821,-38.166383)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#bcd35f;stroke-width:0.829527"
+       id="rect233-7-4"
+       width="182.95387"
+       height="60.869827"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:145.973;display:inline;fill:#1a1a1a;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-9"
+       transform="translate(26.744186,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan305">BUSINESS LOGIC AND </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan306">BEHAVIOR SPECIFIED VIA </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan307">METADATA</tspan></text>
+  </g>
+  <g
+     id="g234-2-1"
+     transform="translate(821.74794,-22.880883)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#f4eed7;stroke-width:0.783294"
+       id="rect233-0-5"
+       width="132.78133"
+       height="66.630684"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:166.705;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan308">BUSINESS LOGIC IS </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan309">SEPARATED FROM </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan310">IMPLEMENTATION</tspan></text>
+  </g>
+  <g
+     id="g234-0-8"
+     transform="translate(583.87842,31.284342)">
+    <rect
+       style="fill:#eef4d7;stroke-width:1.42179"
+       id="rect233-9-30"
+       width="228.68329"
+       height="63.060108"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:210.176;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-3-9"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan311">FRAMEWORK MANAGES TECHNOLOGY-</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan312">SPECIFIC DETAILS (SQL DIALECTS, </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan313">HTTP ROUTING, DATA SERIALIZATION</tspan></text>
+  </g>
+  <g
+     id="g250"
+     transform="translate(13.274336,-35.663717)">
+    <g
+       id="g249-9"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#afc6e9;stroke-width:1.39833"
+           id="rect233-7-44-7-4"
+           width="168.34897"
+           height="153.82217"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4"
+           transform="translate(23.204363,-8.7981066)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan314">ENTITY MODELS
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan315">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan316">DEFINE DATA STRUCTURES, </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan317">HIERARCHIES, AND </tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan318">CONSTRAINTS COMBINING </tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan319">BOTH DECLARATIVE </tspan><tspan
+             x="80.274536"
+             y="294.59289"
+             id="tspan320">DEFINITIONS AND </tspan><tspan
+             x="80.274536"
+             y="307.92627"
+             id="tspan321">IMPERATIVE LAMBDA </tspan><tspan
+             x="80.274536"
+             y="321.25964"
+             id="tspan322">FUNCTIONS FOR COMPLEX </tspan><tspan
+             x="80.274536"
+             y="334.59302"
+             id="tspan323">BUSINESS RULES</tspan></text>
+      </g>
+    </g>
+  </g>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.52973;stroke-width:1.31106"
+     id="path248-9-0-4"
+     cx="193.38585"
+     cy="811.60828"
+     rx="179.18077"
+     ry="151.19891"
+     transform="matrix(0.95310834,-0.30262931,0.75594766,0.65463206,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-8"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.8446861,-0.74031353,0,0.92234306,351.76455,-23.144238)" />
+  <g
+     id="g234-5-9-9-5"
+     transform="translate(654.35888,138.93852)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#abc837;stroke-width:0.699959"
+       id="rect233-7-4-4-2"
+       width="148.13683"
+       height="61.915386"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:145.973;display:inline;fill:#1a1a1a;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-9-7-3"
+       transform="translate(26.744186,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan324">RUNTIME GENERATORS </tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan325">CREATE APPLICATION </tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan326">LAYERS</tspan></text>
+  </g>
+  <g
+     id="g250-2-4"
+     transform="translate(666.97411,-21.310413)">
+    <g
+       id="g249-9-9-7"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-1-1"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#ffeeaa;stroke-width:0.589426"
+           id="rect233-7-44-7-4-4-1"
+           width="328.54718"
+           height="345.38861"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:315.049;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-1-8"
+           transform="translate(20.930233,-2.9069768)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan327">
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan328">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan329">REST API:JSON SCHEMA VALIDATIONS GENERATED FROM </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan330">MODELS, INTEGRATED WITH SWAGGER/OPENAPI </tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan331">DOCUMENTATION
+</tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan332">
+</tspan><tspan
+             x="80.274536"
+             y="294.59289"
+             id="tspan333">DATABASE MODELS: OBJECT-RELATIONAL MAPPING WITH </tspan><tspan
+             x="80.274536"
+             y="307.92627"
+             id="tspan334">DYNAMIC INSTANTIATION OF IN-MEMORY DATA </tspan><tspan
+             x="80.274536"
+             y="321.25964"
+             id="tspan335">STRUCTURES AND CONSTRAINT ENFORCEMENT 
+</tspan><tspan
+             x="80.274536"
+             y="334.59302"
+             id="tspan336">
+</tspan><tspan
+             x="80.274536"
+             y="347.92639"
+             id="tspan337">AUTHORIZATION: SECURITY CONSTRAINTS APPLIED </tspan><tspan
+             x="80.274536"
+             y="361.25976"
+             id="tspan338">ACROSS ENTITY, SUB-ENTITY, PROPERTY, WORKFLOW </tspan><tspan
+             x="80.274536"
+             y="374.59314"
+             id="tspan339">STATES, AND ACTIONS 
+</tspan><tspan
+             x="80.274536"
+             y="387.92651"
+             id="tspan340">
+</tspan><tspan
+             x="80.274536"
+             y="401.25989"
+             id="tspan341">JSON METADATA: BUSINESS SPECIFICATIONS EXPORTABLE </tspan><tspan
+             x="80.274536"
+             y="414.59326"
+             id="tspan342">TO JSON FOR AUTOMATED TESTING AND DOCUMENTATION </tspan><tspan
+             x="80.274536"
+             y="427.92664"
+             id="tspan343">TOOLS
+</tspan><tspan
+             x="80.274536"
+             y="441.26001"
+             id="tspan344">
+</tspan><tspan
+             x="80.274536"
+             y="454.59338"
+             id="tspan345">EXPORT/IMPORT: MULTI-FORMAT DATA EXCHANGE WITH </tspan><tspan
+             x="80.274536"
+             y="467.92676"
+             id="tspan346">VALIDATION CONSISTENCY
+</tspan><tspan
+             x="80.274536"
+             y="481.26013"
+             id="tspan347">
+</tspan><tspan
+             x="80.274536"
+             y="494.59351"
+             id="tspan348">JAVA ENTITY CLASSES: SUPPORT FOR GENERIC MAP </tspan><tspan
+             x="80.274536"
+             y="507.92688"
+             id="tspan349">OBJECTS AND NATIVE JAVA CLASSES GENERATED FROM </tspan><tspan
+             x="80.274536"
+             y="521.26025"
+             id="tspan350">ENTITY MODELS</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:164.151;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           transform="translate(20.930233,-2.9069768)"
+           id="text253"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan351">LAYERS</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g
+     id="g249-0"
+     transform="translate(757.74221,282.83121)"
+     style="fill:#916f7c">
+    <g
+       id="g234-5-5-6-1"
+       transform="translate(22.179623,146.26674)"
+       style="fill:#916f7c">
+      <rect
+         style="fill:#666666;stroke-width:0.589426"
+         id="rect233-7-44-7-5"
+         width="142.85504"
+         height="48.09642"
+         x="-215.05235"
+         y="-105.70112" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#ffffff;stroke-width:1.00157"
+         x="80.274536"
+         y="214.59264"
+         id="text234-5-3-2-8"
+         transform="translate(-275.17135,-298.12299)"><tspan
+           x="80.274536"
+           y="214.59264"
+           id="tspan352">MODEL DRIVEN CODE </tspan><tspan
+           x="80.274536"
+           y="227.92601"
+           id="tspan353">GENERATION</tspan></text>
+    </g>
+  </g>
+  <g
+     id="g250-23"
+     transform="translate(474.29682,50.93536)">
+    <g
+       id="g249-9-1"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-19"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#de87aa;stroke-width:1.39833"
+           id="rect233-7-44-7-4-8"
+           width="163.32104"
+           height="132.03447"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-0"
+           transform="translate(23.204363,-8.7981066)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan354">SINGLE SOURCE OF METADA
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan355">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan356">ENTITY AND WORKFLOW </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan357">MODELS CONTAINS </tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan358">METADATA USED BY </tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan359">RUNTIME GENERATORS TO </tspan><tspan
+             x="80.274536"
+             y="294.59289"
+             id="tspan360">CREATE APPLICATION </tspan><tspan
+             x="80.274536"
+             y="307.92627"
+             id="tspan361">LAYERS</tspan></text>
+      </g>
+    </g>
+  </g>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.52973;stroke-width:1.36582"
+     id="path248-9-0-9"
+     cx="630.03326"
+     cy="998.77155"
+     rx="186.66447"
+     ry="157.51392"
+     transform="matrix(0.95310834,-0.30262931,0.75594766,0.65463206,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-0"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.7088447,-0.68579733,0,0.85442233,917.56584,-4.485593)" />
+  <g
+     id="g234-5-9-9-1"
+     transform="translate(1252.0876,163.02569)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#abc837;stroke-width:0.699959"
+       id="rect233-7-4-4-9"
+       width="152.02031"
+       height="206.57559"
+       x="133.46461"
+       y="189.90445" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:145.973;display:inline;fill:#1a1a1a;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-9-7-38"
+       transform="translate(59.753895,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan362">APPLICATION LAYER
+</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan363">
+</tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan364">BUILT ON SPRING </tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan365">FRAMEWORK, SPRING </tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan366">SECURITY, AND SPRING </tspan><tspan
+         x="80.274536"
+         y="281.25952"
+         id="tspan367">BOOT, THE APPLICATION </tspan><tspan
+         x="80.274536"
+         y="294.59289"
+         id="tspan368">LAYER EMPHASIZES DRY </tspan><tspan
+         x="80.274536"
+         y="307.92627"
+         id="tspan369">PRINCIPLES AND </tspan><tspan
+         x="80.274536"
+         y="321.25964"
+         id="tspan370">DEVELOPER </tspan><tspan
+         x="80.274536"
+         y="334.59302"
+         id="tspan371">PRODUCTIVITY:
+</tspan><tspan
+         x="80.274536"
+         y="347.92639"
+         id="tspan372">
+</tspan><tspan
+         x="80.274536"
+         y="361.25976"
+         id="tspan373">BEAN CONFIGURATION
+</tspan><tspan
+         x="80.274536"
+         y="374.59314"
+         id="tspan374">REST INTERFACE </tspan><tspan
+         x="80.274536"
+         y="387.92651"
+         id="tspan375">FEATURES
+</tspan><tspan
+         x="80.274536"
+         y="401.25989"
+         id="tspan376">
+</tspan><tspan
+         x="80.274536"
+         y="414.59326"
+         id="tspan377">
+</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:0.29009;stroke:#000000;stroke-width:1.00157;stroke-opacity:0.0216216"
+       x="133.34929"
+       y="353.94516"
+       id="text276"><tspan
+         sodipodi:role="line"
+         id="tspan276"
+         x="133.34929"
+         y="353.94516" /></text>
+  </g>
+  <g
+     id="g250-2-0"
+     transform="translate(1086.1188,44.53149)">
+    <g
+       id="g249-9-9-0"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-1-9"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#ffeeaa;stroke-width:0.589426"
+           id="rect233-7-44-7-4-4-3"
+           width="222.91551"
+           height="329.07776"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:209.782;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-1-3"
+           transform="translate(20.930233,-2.9069768)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan378">DATABASE LAYER
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan379">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan380">MIXED STORAGE MODES: COMPLEX </tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan381">JSON TREE STRUCTURES, NATIVE </tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan382">RELATIONAL TABLES, OR HYBRID </tspan><tspan
+             x="80.274536"
+             y="281.25952"
+             id="tspan383">APPROACHES 
+</tspan><tspan
+             x="80.274536"
+             y="294.59289"
+             id="tspan384">
+</tspan><tspan
+             x="80.274536"
+             y="307.92627"
+             id="tspan385">LOGICAL DATABASE API: BASED ON </tspan><tspan
+             x="80.274536"
+             y="321.25964"
+             id="tspan386">MONGODB DRIVER API WITH SUPPORT </tspan><tspan
+             x="80.274536"
+             y="334.59302"
+             id="tspan387">FOR BASIC QUERY TYPES; 
+</tspan><tspan
+             x="80.274536"
+             y="347.92639"
+             id="tspan388">
+</tspan><tspan
+             x="80.274536"
+             y="361.25976"
+             id="tspan389">JSON SUPPORT: ENABLES INDEXING </tspan><tspan
+             x="80.274536"
+             y="374.59314"
+             id="tspan390">AND REASONABLE QUERY PERFORMANCE </tspan><tspan
+             x="80.274536"
+             y="387.92651"
+             id="tspan391">FOR MOST SCENARIOS
+</tspan><tspan
+             x="80.274536"
+             y="401.25989"
+             id="tspan392">
+</tspan><tspan
+             x="80.274536"
+             y="414.59326"
+             id="tspan393">TRANSACTION SUPPORT: AVAILABLE </tspan><tspan
+             x="80.274536"
+             y="427.92664"
+             id="tspan394">ACROSS ALL SUPPORTED DATABASE </tspan><tspan
+             x="80.274536"
+             y="441.26001"
+             id="tspan395">ENGINES
+</tspan><tspan
+             x="80.274536"
+             y="454.59338"
+             id="tspan396"> 
+</tspan><tspan
+             x="80.274536"
+             y="467.92676"
+             id="tspan397">AUDIT JOURNAL: OPTIONAL TRACKING </tspan><tspan
+             x="80.274536"
+             y="481.26013"
+             id="tspan398">OF ALL ENTITY CHANGES AS JSON </tspan><tspan
+             x="80.274536"
+             y="494.59351"
+             id="tspan399">PATCHES, ENABLING VERSION </tspan><tspan
+             x="80.274536"
+             y="507.92688"
+             id="tspan400">RECONSTRUCTION</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g
+     id="g234-5-5-6-13"
+     transform="translate(997.34789,127.26323)"
+     style="fill:#916f7c">
+    <rect
+       style="fill:#666666;stroke-width:0.589426"
+       id="rect233-7-44-7-3"
+       width="180.35504"
+       height="44.567646"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:175.149;display:inline;fill:#ffffff;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3-2-3"
+       transform="translate(24.660853,-0.3633721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan401">THREE TIER APP STRUCTURE</tspan></text>
+  </g>
+  <g
+     id="g250-3"
+     transform="translate(1085.73,-48.614601)">
+    <g
+       id="g249-9-11"
+       transform="translate(-49.518703,85.956597)">
+      <g
+         id="g234-5-5-6-9-7"
+         transform="translate(22.179623,146.26674)"
+         style="fill:#afc6e9">
+        <rect
+           style="fill:#afc6e9;stroke-width:1.39833"
+           id="rect233-7-44-7-4-9"
+           width="154.75674"
+           height="81.006638"
+           x="92.68792"
+           y="187.96271" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+           x="80.274536"
+           y="214.59264"
+           id="text234-5-3-2-4-7"
+           transform="translate(23.204363,-8.7981066)"><tspan
+             x="80.274536"
+             y="214.59264"
+             id="tspan402">STANDARD ARCHITECTURE
+</tspan><tspan
+             x="80.274536"
+             y="227.92601"
+             id="tspan403">
+</tspan><tspan
+             x="80.274536"
+             y="241.25938"
+             id="tspan404">DATABASE LAYER
+</tspan><tspan
+             x="80.274536"
+             y="254.59276"
+             id="tspan405">APPLICATION LAYER
+</tspan><tspan
+             x="80.274536"
+             y="267.92615"
+             id="tspan406">CLIENT LAYER</tspan></text>
+      </g>
+    </g>
+  </g>
+  <script
+     id="mesh_polyfill"
+     type="text/javascript">
+!function(){const t=&quot;http://www.w3.org/2000/svg&quot;,e=&quot;http://www.w3.org/1999/xlink&quot;,s=&quot;http://www.w3.org/1999/xhtml&quot;,r=2;if(document.createElementNS(t,&quot;meshgradient&quot;).x)return;const n=(t,e,s,r)=&gt;{let n=new x(.5*(e.x+s.x),.5*(e.y+s.y)),o=new x(.5*(t.x+e.x),.5*(t.y+e.y)),i=new x(.5*(s.x+r.x),.5*(s.y+r.y)),a=new x(.5*(n.x+o.x),.5*(n.y+o.y)),h=new x(.5*(n.x+i.x),.5*(n.y+i.y)),l=new x(.5*(a.x+h.x),.5*(a.y+h.y));return[[t,o,a,l],[l,h,i,r]]},o=t=&gt;{let e=t[0].distSquared(t[1]),s=t[2].distSquared(t[3]),r=.25*t[0].distSquared(t[2]),n=.25*t[1].distSquared(t[3]),o=e&gt;s?e:s,i=r&gt;n?r:n;return 18*(o&gt;i?o:i)},i=(t,e)=&gt;Math.sqrt(t.distSquared(e)),a=(t,e)=&gt;t.scale(2/3).add(e.scale(1/3)),h=t=&gt;{let e,s,r,n,o,i,a,h=new g;return t.match(/(\w+\(\s*[^)]+\))+/g).forEach(t=&gt;{let l=t.match(/[\w.-]+/g),d=l.shift();switch(d){case&quot;translate&quot;:2===l.length?e=new g(1,0,0,1,l[0],l[1]):(console.error(&quot;mesh.js: translate does not have 2 arguments!&quot;),e=new g(1,0,0,1,0,0)),h=h.append(e);break;case&quot;scale&quot;:1===l.length?s=new g(l[0],0,0,l[0],0,0):2===l.length?s=new g(l[0],0,0,l[1],0,0):(console.error(&quot;mesh.js: scale does not have 1 or 2 arguments!&quot;),s=new g(1,0,0,1,0,0)),h=h.append(s);break;case&quot;rotate&quot;:if(3===l.length&amp;&amp;(e=new g(1,0,0,1,l[1],l[2]),h=h.append(e)),l[0]){r=l[0]*Math.PI/180;let t=Math.cos(r),e=Math.sin(r);Math.abs(t)&lt;1e-16&amp;&amp;(t=0),Math.abs(e)&lt;1e-16&amp;&amp;(e=0),a=new g(t,e,-e,t,0,0),h=h.append(a)}else console.error(&quot;math.js: No argument to rotate transform!&quot;);3===l.length&amp;&amp;(e=new g(1,0,0,1,-l[1],-l[2]),h=h.append(e));break;case&quot;skewX&quot;:l[0]?(r=l[0]*Math.PI/180,n=Math.tan(r),o=new g(1,0,n,1,0,0),h=h.append(o)):console.error(&quot;math.js: No argument to skewX transform!&quot;);break;case&quot;skewY&quot;:l[0]?(r=l[0]*Math.PI/180,n=Math.tan(r),i=new g(1,n,0,1,0,0),h=h.append(i)):console.error(&quot;math.js: No argument to skewY transform!&quot;);break;case&quot;matrix&quot;:6===l.length?h=h.append(new g(...l)):console.error(&quot;math.js: Incorrect number of arguments for matrix!&quot;);break;default:console.error(&quot;mesh.js: Unhandled transform type: &quot;+d)}}),h},l=t=&gt;{let e=[],s=t.split(/[ ,]+/);for(let t=0,r=s.length-1;t&lt;r;t+=2)e.push(new x(parseFloat(s[t]),parseFloat(s[t+1])));return e},d=(t,e)=&gt;{for(let s in e)t.setAttribute(s,e[s])},c=(t,e,s,r,n)=&gt;{let o,i,a=[0,0,0,0];for(let h=0;h&lt;3;++h)e[h]&lt;t[h]&amp;&amp;e[h]&lt;s[h]||t[h]&lt;e[h]&amp;&amp;s[h]&lt;e[h]?a[h]=0:(a[h]=.5*((e[h]-t[h])/r+(s[h]-e[h])/n),o=Math.abs(3*(e[h]-t[h])/r),i=Math.abs(3*(s[h]-e[h])/n),a[h]&gt;o?a[h]=o:a[h]&gt;i&amp;&amp;(a[h]=i));return a},u=[[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0],[-3,3,0,0,-2,-1,0,0,0,0,0,0,0,0,0,0],[2,-2,0,0,1,1,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,0,0,-3,3,0,0,-2,-1,0,0],[0,0,0,0,0,0,0,0,2,-2,0,0,1,1,0,0],[-3,0,3,0,0,0,0,0,-2,0,-1,0,0,0,0,0],[0,0,0,0,-3,0,3,0,0,0,0,0,-2,0,-1,0],[9,-9,-9,9,6,3,-6,-3,6,-6,3,-3,4,2,2,1],[-6,6,6,-6,-3,-3,3,3,-4,4,-2,2,-2,-2,-1,-1],[2,0,-2,0,0,0,0,0,1,0,1,0,0,0,0,0],[0,0,0,0,2,0,-2,0,0,0,0,0,1,0,1,0],[-6,6,6,-6,-4,-2,4,2,-3,3,-3,3,-2,-1,-2,-1],[4,-4,-4,4,2,2,-2,-2,2,-2,2,-2,1,1,1,1]],f=t=&gt;{let e=[];for(let s=0;s&lt;16;++s){e[s]=0;for(let r=0;r&lt;16;++r)e[s]+=u[s][r]*t[r]}return e},p=(t,e,s)=&gt;{const r=e*e,n=s*s,o=e*e*e,i=s*s*s;return t[0]+t[1]*e+t[2]*r+t[3]*o+t[4]*s+t[5]*s*e+t[6]*s*r+t[7]*s*o+t[8]*n+t[9]*n*e+t[10]*n*r+t[11]*n*o+t[12]*i+t[13]*i*e+t[14]*i*r+t[15]*i*o},y=t=&gt;{let e=[],s=[],r=[];for(let s=0;s&lt;4;++s)e[s]=[],e[s][0]=n(t[0][s],t[1][s],t[2][s],t[3][s]),e[s][1]=[],e[s][1].push(...n(...e[s][0][0])),e[s][1].push(...n(...e[s][0][1])),e[s][2]=[],e[s][2].push(...n(...e[s][1][0])),e[s][2].push(...n(...e[s][1][1])),e[s][2].push(...n(...e[s][1][2])),e[s][2].push(...n(...e[s][1][3]));for(let t=0;t&lt;8;++t){s[t]=[];for(let r=0;r&lt;4;++r)s[t][r]=[],s[t][r][0]=n(e[0][2][t][r],e[1][2][t][r],e[2][2][t][r],e[3][2][t][r]),s[t][r][1]=[],s[t][r][1].push(...n(...s[t][r][0][0])),s[t][r][1].push(...n(...s[t][r][0][1])),s[t][r][2]=[],s[t][r][2].push(...n(...s[t][r][1][0])),s[t][r][2].push(...n(...s[t][r][1][1])),s[t][r][2].push(...n(...s[t][r][1][2])),s[t][r][2].push(...n(...s[t][r][1][3]))}for(let t=0;t&lt;8;++t){r[t]=[];for(let e=0;e&lt;8;++e)r[t][e]=[],r[t][e][0]=s[t][0][2][e],r[t][e][1]=s[t][1][2][e],r[t][e][2]=s[t][2][2][e],r[t][e][3]=s[t][3][2][e]}return r};class x{constructor(t,e){this.x=t||0,this.y=e||0}toString(){return`(x=${this.x}, y=${this.y})`}clone(){return new x(this.x,this.y)}add(t){return new x(this.x+t.x,this.y+t.y)}scale(t){return void 0===t.x?new x(this.x*t,this.y*t):new x(this.x*t.x,this.y*t.y)}distSquared(t){let e=this.x-t.x,s=this.y-t.y;return e*e+s*s}transform(t){let e=this.x*t.a+this.y*t.c+t.e,s=this.x*t.b+this.y*t.d+t.f;return new x(e,s)}}class g{constructor(t,e,s,r,n,o){void 0===t?(this.a=1,this.b=0,this.c=0,this.d=1,this.e=0,this.f=0):(this.a=t,this.b=e,this.c=s,this.d=r,this.e=n,this.f=o)}toString(){return`affine: ${this.a} ${this.c} ${this.e} \n       ${this.b} ${this.d} ${this.f}`}append(t){t instanceof g||console.error(&quot;mesh.js: argument to Affine.append is not affine!&quot;);let e=this.a*t.a+this.c*t.b,s=this.b*t.a+this.d*t.b,r=this.a*t.c+this.c*t.d,n=this.b*t.c+this.d*t.d,o=this.a*t.e+this.c*t.f+this.e,i=this.b*t.e+this.d*t.f+this.f;return new g(e,s,r,n,o,i)}}class w{constructor(t,e){this.nodes=t,this.colors=e}paintCurve(t,e){if(o(this.nodes)&gt;r){const s=n(...this.nodes);let r=[[],[]],o=[[],[]];for(let t=0;t&lt;4;++t)r[0][t]=this.colors[0][t],r[1][t]=(this.colors[0][t]+this.colors[1][t])/2,o[0][t]=r[1][t],o[1][t]=this.colors[1][t];let i=new w(s[0],r),a=new w(s[1],o);i.paintCurve(t,e),a.paintCurve(t,e)}else{let s=Math.round(this.nodes[0].x);if(s&gt;=0&amp;&amp;s&lt;e){let r=4*(~~this.nodes[0].y*e+s);t[r]=Math.round(this.colors[0][0]),t[r+1]=Math.round(this.colors[0][1]),t[r+2]=Math.round(this.colors[0][2]),t[r+3]=Math.round(this.colors[0][3])}}}}class m{constructor(t,e){this.nodes=t,this.colors=e}split(){let t=[[],[],[],[]],e=[[],[],[],[]],s=[[[],[]],[[],[]]],r=[[[],[]],[[],[]]];for(let s=0;s&lt;4;++s){const r=n(this.nodes[0][s],this.nodes[1][s],this.nodes[2][s],this.nodes[3][s]);t[0][s]=r[0][0],t[1][s]=r[0][1],t[2][s]=r[0][2],t[3][s]=r[0][3],e[0][s]=r[1][0],e[1][s]=r[1][1],e[2][s]=r[1][2],e[3][s]=r[1][3]}for(let t=0;t&lt;4;++t)s[0][0][t]=this.colors[0][0][t],s[0][1][t]=this.colors[0][1][t],s[1][0][t]=(this.colors[0][0][t]+this.colors[1][0][t])/2,s[1][1][t]=(this.colors[0][1][t]+this.colors[1][1][t])/2,r[0][0][t]=s[1][0][t],r[0][1][t]=s[1][1][t],r[1][0][t]=this.colors[1][0][t],r[1][1][t]=this.colors[1][1][t];return[new m(t,s),new m(e,r)]}paint(t,e){let s,n=!1;for(let t=0;t&lt;4;++t)if((s=o([this.nodes[0][t],this.nodes[1][t],this.nodes[2][t],this.nodes[3][t]]))&gt;r){n=!0;break}if(n){let s=this.split();s[0].paint(t,e),s[1].paint(t,e)}else{new w([...this.nodes[0]],[...this.colors[0]]).paintCurve(t,e)}}}class b{constructor(t){this.readMesh(t),this.type=t.getAttribute(&quot;type&quot;)||&quot;bilinear&quot;}readMesh(t){let e=[[]],s=[[]],r=Number(t.getAttribute(&quot;x&quot;)),n=Number(t.getAttribute(&quot;y&quot;));e[0][0]=new x(r,n);let o=t.children;for(let t=0,r=o.length;t&lt;r;++t){e[3*t+1]=[],e[3*t+2]=[],e[3*t+3]=[],s[t+1]=[];let r=o[t].children;for(let n=0,o=r.length;n&lt;o;++n){let o=r[n].children;for(let r=0,i=o.length;r&lt;i;++r){let i=r;0!==t&amp;&amp;++i;let h,d=o[r].getAttribute(&quot;path&quot;),c=&quot;l&quot;;null!=d&amp;&amp;(c=(h=d.match(/\s*([lLcC])\s*(.*)/))[1]);let u=l(h[2]);switch(c){case&quot;l&quot;:0===i?(e[3*t][3*n+3]=u[0].add(e[3*t][3*n]),e[3*t][3*n+1]=a(e[3*t][3*n],e[3*t][3*n+3]),e[3*t][3*n+2]=a(e[3*t][3*n+3],e[3*t][3*n])):1===i?(e[3*t+3][3*n+3]=u[0].add(e[3*t][3*n+3]),e[3*t+1][3*n+3]=a(e[3*t][3*n+3],e[3*t+3][3*n+3]),e[3*t+2][3*n+3]=a(e[3*t+3][3*n+3],e[3*t][3*n+3])):2===i?(0===n&amp;&amp;(e[3*t+3][3*n+0]=u[0].add(e[3*t+3][3*n+3])),e[3*t+3][3*n+1]=a(e[3*t+3][3*n],e[3*t+3][3*n+3]),e[3*t+3][3*n+2]=a(e[3*t+3][3*n+3],e[3*t+3][3*n])):(e[3*t+1][3*n]=a(e[3*t][3*n],e[3*t+3][3*n]),e[3*t+2][3*n]=a(e[3*t+3][3*n],e[3*t][3*n]));break;case&quot;L&quot;:0===i?(e[3*t][3*n+3]=u[0],e[3*t][3*n+1]=a(e[3*t][3*n],e[3*t][3*n+3]),e[3*t][3*n+2]=a(e[3*t][3*n+3],e[3*t][3*n])):1===i?(e[3*t+3][3*n+3]=u[0],e[3*t+1][3*n+3]=a(e[3*t][3*n+3],e[3*t+3][3*n+3]),e[3*t+2][3*n+3]=a(e[3*t+3][3*n+3],e[3*t][3*n+3])):2===i?(0===n&amp;&amp;(e[3*t+3][3*n+0]=u[0]),e[3*t+3][3*n+1]=a(e[3*t+3][3*n],e[3*t+3][3*n+3]),e[3*t+3][3*n+2]=a(e[3*t+3][3*n+3],e[3*t+3][3*n])):(e[3*t+1][3*n]=a(e[3*t][3*n],e[3*t+3][3*n]),e[3*t+2][3*n]=a(e[3*t+3][3*n],e[3*t][3*n]));break;case&quot;c&quot;:0===i?(e[3*t][3*n+1]=u[0].add(e[3*t][3*n]),e[3*t][3*n+2]=u[1].add(e[3*t][3*n]),e[3*t][3*n+3]=u[2].add(e[3*t][3*n])):1===i?(e[3*t+1][3*n+3]=u[0].add(e[3*t][3*n+3]),e[3*t+2][3*n+3]=u[1].add(e[3*t][3*n+3]),e[3*t+3][3*n+3]=u[2].add(e[3*t][3*n+3])):2===i?(e[3*t+3][3*n+2]=u[0].add(e[3*t+3][3*n+3]),e[3*t+3][3*n+1]=u[1].add(e[3*t+3][3*n+3]),0===n&amp;&amp;(e[3*t+3][3*n+0]=u[2].add(e[3*t+3][3*n+3]))):(e[3*t+2][3*n]=u[0].add(e[3*t+3][3*n]),e[3*t+1][3*n]=u[1].add(e[3*t+3][3*n]));break;case&quot;C&quot;:0===i?(e[3*t][3*n+1]=u[0],e[3*t][3*n+2]=u[1],e[3*t][3*n+3]=u[2]):1===i?(e[3*t+1][3*n+3]=u[0],e[3*t+2][3*n+3]=u[1],e[3*t+3][3*n+3]=u[2]):2===i?(e[3*t+3][3*n+2]=u[0],e[3*t+3][3*n+1]=u[1],0===n&amp;&amp;(e[3*t+3][3*n+0]=u[2])):(e[3*t+2][3*n]=u[0],e[3*t+1][3*n]=u[1]);break;default:console.error(&quot;mesh.js: &quot;+c+&quot; invalid path type.&quot;)}if(0===t&amp;&amp;0===n||r&gt;0){let e=window.getComputedStyle(o[r]).stopColor.match(/^rgb\s*\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\)$/i),a=window.getComputedStyle(o[r]).stopOpacity,h=255;a&amp;&amp;(h=Math.floor(255*a)),e&amp;&amp;(0===i?(s[t][n]=[],s[t][n][0]=Math.floor(e[1]),s[t][n][1]=Math.floor(e[2]),s[t][n][2]=Math.floor(e[3]),s[t][n][3]=h):1===i?(s[t][n+1]=[],s[t][n+1][0]=Math.floor(e[1]),s[t][n+1][1]=Math.floor(e[2]),s[t][n+1][2]=Math.floor(e[3]),s[t][n+1][3]=h):2===i?(s[t+1][n+1]=[],s[t+1][n+1][0]=Math.floor(e[1]),s[t+1][n+1][1]=Math.floor(e[2]),s[t+1][n+1][2]=Math.floor(e[3]),s[t+1][n+1][3]=h):3===i&amp;&amp;(s[t+1][n]=[],s[t+1][n][0]=Math.floor(e[1]),s[t+1][n][1]=Math.floor(e[2]),s[t+1][n][2]=Math.floor(e[3]),s[t+1][n][3]=h))}}e[3*t+1][3*n+1]=new x,e[3*t+1][3*n+2]=new x,e[3*t+2][3*n+1]=new x,e[3*t+2][3*n+2]=new x,e[3*t+1][3*n+1].x=(-4*e[3*t][3*n].x+6*(e[3*t][3*n+1].x+e[3*t+1][3*n].x)+-2*(e[3*t][3*n+3].x+e[3*t+3][3*n].x)+3*(e[3*t+3][3*n+1].x+e[3*t+1][3*n+3].x)+-1*e[3*t+3][3*n+3].x)/9,e[3*t+1][3*n+2].x=(-4*e[3*t][3*n+3].x+6*(e[3*t][3*n+2].x+e[3*t+1][3*n+3].x)+-2*(e[3*t][3*n].x+e[3*t+3][3*n+3].x)+3*(e[3*t+3][3*n+2].x+e[3*t+1][3*n].x)+-1*e[3*t+3][3*n].x)/9,e[3*t+2][3*n+1].x=(-4*e[3*t+3][3*n].x+6*(e[3*t+3][3*n+1].x+e[3*t+2][3*n].x)+-2*(e[3*t+3][3*n+3].x+e[3*t][3*n].x)+3*(e[3*t][3*n+1].x+e[3*t+2][3*n+3].x)+-1*e[3*t][3*n+3].x)/9,e[3*t+2][3*n+2].x=(-4*e[3*t+3][3*n+3].x+6*(e[3*t+3][3*n+2].x+e[3*t+2][3*n+3].x)+-2*(e[3*t+3][3*n].x+e[3*t][3*n+3].x)+3*(e[3*t][3*n+2].x+e[3*t+2][3*n].x)+-1*e[3*t][3*n].x)/9,e[3*t+1][3*n+1].y=(-4*e[3*t][3*n].y+6*(e[3*t][3*n+1].y+e[3*t+1][3*n].y)+-2*(e[3*t][3*n+3].y+e[3*t+3][3*n].y)+3*(e[3*t+3][3*n+1].y+e[3*t+1][3*n+3].y)+-1*e[3*t+3][3*n+3].y)/9,e[3*t+1][3*n+2].y=(-4*e[3*t][3*n+3].y+6*(e[3*t][3*n+2].y+e[3*t+1][3*n+3].y)+-2*(e[3*t][3*n].y+e[3*t+3][3*n+3].y)+3*(e[3*t+3][3*n+2].y+e[3*t+1][3*n].y)+-1*e[3*t+3][3*n].y)/9,e[3*t+2][3*n+1].y=(-4*e[3*t+3][3*n].y+6*(e[3*t+3][3*n+1].y+e[3*t+2][3*n].y)+-2*(e[3*t+3][3*n+3].y+e[3*t][3*n].y)+3*(e[3*t][3*n+1].y+e[3*t+2][3*n+3].y)+-1*e[3*t][3*n+3].y)/9,e[3*t+2][3*n+2].y=(-4*e[3*t+3][3*n+3].y+6*(e[3*t+3][3*n+2].y+e[3*t+2][3*n+3].y)+-2*(e[3*t+3][3*n].y+e[3*t][3*n+3].y)+3*(e[3*t][3*n+2].y+e[3*t+2][3*n].y)+-1*e[3*t][3*n].y)/9}}this.nodes=e,this.colors=s}paintMesh(t,e){let s=(this.nodes.length-1)/3,r=(this.nodes[0].length-1)/3;if(&quot;bilinear&quot;===this.type||s&lt;2||r&lt;2){let n;for(let o=0;o&lt;s;++o)for(let s=0;s&lt;r;++s){let r=[];for(let t=3*o,e=3*o+4;t&lt;e;++t)r.push(this.nodes[t].slice(3*s,3*s+4));let i=[];i.push(this.colors[o].slice(s,s+2)),i.push(this.colors[o+1].slice(s,s+2)),(n=new m(r,i)).paint(t,e)}}else{let n,o,a,h,l,d,u;const x=s,g=r;s++,r++;let w=new Array(s);for(let t=0;t&lt;s;++t){w[t]=new Array(r);for(let e=0;e&lt;r;++e)w[t][e]=[],w[t][e][0]=this.nodes[3*t][3*e],w[t][e][1]=this.colors[t][e]}for(let t=0;t&lt;s;++t)for(let e=0;e&lt;r;++e)0!==t&amp;&amp;t!==x&amp;&amp;(n=i(w[t-1][e][0],w[t][e][0]),o=i(w[t+1][e][0],w[t][e][0]),w[t][e][2]=c(w[t-1][e][1],w[t][e][1],w[t+1][e][1],n,o)),0!==e&amp;&amp;e!==g&amp;&amp;(n=i(w[t][e-1][0],w[t][e][0]),o=i(w[t][e+1][0],w[t][e][0]),w[t][e][3]=c(w[t][e-1][1],w[t][e][1],w[t][e+1][1],n,o));for(let t=0;t&lt;r;++t){w[0][t][2]=[],w[x][t][2]=[];for(let e=0;e&lt;4;++e)n=i(w[1][t][0],w[0][t][0]),o=i(w[x][t][0],w[x-1][t][0]),w[0][t][2][e]=n&gt;0?2*(w[1][t][1][e]-w[0][t][1][e])/n-w[1][t][2][e]:0,w[x][t][2][e]=o&gt;0?2*(w[x][t][1][e]-w[x-1][t][1][e])/o-w[x-1][t][2][e]:0}for(let t=0;t&lt;s;++t){w[t][0][3]=[],w[t][g][3]=[];for(let e=0;e&lt;4;++e)n=i(w[t][1][0],w[t][0][0]),o=i(w[t][g][0],w[t][g-1][0]),w[t][0][3][e]=n&gt;0?2*(w[t][1][1][e]-w[t][0][1][e])/n-w[t][1][3][e]:0,w[t][g][3][e]=o&gt;0?2*(w[t][g][1][e]-w[t][g-1][1][e])/o-w[t][g-1][3][e]:0}for(let s=0;s&lt;x;++s)for(let r=0;r&lt;g;++r){let n=i(w[s][r][0],w[s+1][r][0]),o=i(w[s][r+1][0],w[s+1][r+1][0]),c=i(w[s][r][0],w[s][r+1][0]),x=i(w[s+1][r][0],w[s+1][r+1][0]),g=[[],[],[],[]];for(let t=0;t&lt;4;++t){(d=[])[0]=w[s][r][1][t],d[1]=w[s+1][r][1][t],d[2]=w[s][r+1][1][t],d[3]=w[s+1][r+1][1][t],d[4]=w[s][r][2][t]*n,d[5]=w[s+1][r][2][t]*n,d[6]=w[s][r+1][2][t]*o,d[7]=w[s+1][r+1][2][t]*o,d[8]=w[s][r][3][t]*c,d[9]=w[s+1][r][3][t]*x,d[10]=w[s][r+1][3][t]*c,d[11]=w[s+1][r+1][3][t]*x,d[12]=0,d[13]=0,d[14]=0,d[15]=0,u=f(d);for(let e=0;e&lt;9;++e){g[t][e]=[];for(let s=0;s&lt;9;++s)g[t][e][s]=p(u,e/8,s/8),g[t][e][s]&gt;255?g[t][e][s]=255:g[t][e][s]&lt;0&amp;&amp;(g[t][e][s]=0)}}h=[];for(let t=3*s,e=3*s+4;t&lt;e;++t)h.push(this.nodes[t].slice(3*r,3*r+4));l=y(h);for(let s=0;s&lt;8;++s)for(let r=0;r&lt;8;++r)(a=new m(l[s][r],[[[g[0][s][r],g[1][s][r],g[2][s][r],g[3][s][r]],[g[0][s][r+1],g[1][s][r+1],g[2][s][r+1],g[3][s][r+1]]],[[g[0][s+1][r],g[1][s+1][r],g[2][s+1][r],g[3][s+1][r]],[g[0][s+1][r+1],g[1][s+1][r+1],g[2][s+1][r+1],g[3][s+1][r+1]]]])).paint(t,e)}}}transform(t){if(t instanceof x)for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].add(t);else if(t instanceof g)for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].transform(t)}scale(t){for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].scale(t)}}document.querySelectorAll(&quot;rect,circle,ellipse,path,text&quot;).forEach((r,n)=&gt;{let o=r.getAttribute(&quot;id&quot;);o||(o=&quot;patchjs_shape&quot;+n,r.setAttribute(&quot;id&quot;,o));const i=r.style.fill.match(/^url\(\s*&quot;?\s*#([^\s&quot;]+)&quot;?\s*\)/),a=r.style.stroke.match(/^url\(\s*&quot;?\s*#([^\s&quot;]+)&quot;?\s*\)/);if(i&amp;&amp;i[1]){const a=document.getElementById(i[1]);if(a&amp;&amp;&quot;meshgradient&quot;===a.nodeName){const i=r.getBBox();let l=document.createElementNS(s,&quot;canvas&quot;);d(l,{width:i.width,height:i.height});const c=l.getContext(&quot;2d&quot;);let u=c.createImageData(i.width,i.height);const f=new b(a);&quot;objectBoundingBox&quot;===a.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;f.scale(new x(i.width,i.height));const p=a.getAttribute(&quot;gradientTransform&quot;);null!=p&amp;&amp;f.transform(h(p)),&quot;userSpaceOnUse&quot;===a.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;f.transform(new x(-i.x,-i.y)),f.paintMesh(u.data,l.width),c.putImageData(u,0,0);const y=document.createElementNS(t,&quot;image&quot;);d(y,{width:i.width,height:i.height,x:i.x,y:i.y});let g=l.toDataURL();y.setAttributeNS(e,&quot;xlink:href&quot;,g),r.parentNode.insertBefore(y,r),r.style.fill=&quot;none&quot;;const w=document.createElementNS(t,&quot;use&quot;);w.setAttributeNS(e,&quot;xlink:href&quot;,&quot;#&quot;+o);const m=&quot;patchjs_clip&quot;+n,M=document.createElementNS(t,&quot;clipPath&quot;);M.setAttribute(&quot;id&quot;,m),M.appendChild(w),r.parentElement.insertBefore(M,r),y.setAttribute(&quot;clip-path&quot;,&quot;url(#&quot;+m+&quot;)&quot;),u=null,l=null,g=null}}if(a&amp;&amp;a[1]){const o=document.getElementById(a[1]);if(o&amp;&amp;&quot;meshgradient&quot;===o.nodeName){const i=parseFloat(r.style.strokeWidth.slice(0,-2))*(parseFloat(r.style.strokeMiterlimit)||parseFloat(r.getAttribute(&quot;stroke-miterlimit&quot;))||1),a=r.getBBox(),l=Math.trunc(a.width+i),c=Math.trunc(a.height+i),u=Math.trunc(a.x-i/2),f=Math.trunc(a.y-i/2);let p=document.createElementNS(s,&quot;canvas&quot;);d(p,{width:l,height:c});const y=p.getContext(&quot;2d&quot;);let g=y.createImageData(l,c);const w=new b(o);&quot;objectBoundingBox&quot;===o.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;w.scale(new x(l,c));const m=o.getAttribute(&quot;gradientTransform&quot;);null!=m&amp;&amp;w.transform(h(m)),&quot;userSpaceOnUse&quot;===o.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;w.transform(new x(-u,-f)),w.paintMesh(g.data,p.width),y.putImageData(g,0,0);const M=document.createElementNS(t,&quot;image&quot;);d(M,{width:l,height:c,x:0,y:0});let S=p.toDataURL();M.setAttributeNS(e,&quot;xlink:href&quot;,S);const k=&quot;pattern_clip&quot;+n,A=document.createElementNS(t,&quot;pattern&quot;);d(A,{id:k,patternUnits:&quot;userSpaceOnUse&quot;,width:l,height:c,x:u,y:f}),A.appendChild(M),o.parentNode.appendChild(A),r.style.stroke=&quot;url(#&quot;+k+&quot;)&quot;,g=null,p=null,S=null}}})}();
+</script>
+  <ellipse
+     style="fill:#cccccc;fill-opacity:0.571171;stroke-width:1.07361"
+     id="path248-9-5-7"
+     cx="-411.74478"
+     cy="1425.4777"
+     rx="152.46631"
+     ry="119.15746"
+     transform="matrix(0.97135381,-0.2376379,0.83183424,0.55502414,0,0)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#999999;fill-opacity:0.29009;fill-rule:evenodd;stroke:#000000;stroke-opacity:0.0216216"
+     id="path271-9-2-3"
+     sodipodi:cx="169.86301"
+     sodipodi:cy="608.21918"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="100.00938"
+     sodipodi:argument="-17.908564"
+     sodipodi:t0="0"
+     d="m 169.86301,608.21918 c 2.95336,4.05228 -4.00531,5.98032 -6.73516,4.90868 -7.39772,-2.90409 -7.08987,-12.91485 -3.0822,-18.37899 7.16877,-9.77408 21.64722,-8.77973 30.02282,-1.25573 12.29155,11.04177 10.54051,30.50558 -0.57074,41.66666 -14.80956,14.87596 -39.40967,12.33275 -53.3105,-2.39722 -17.49279,-18.53617 -14.14154,-48.33577 4.2237,-64.95434 22.24275,-20.12731 57.27433,-15.95993 76.59817,6.05018 22.77248,25.93814 17.78437,66.22066 -7.87665,88.24201 -29.62667,25.42451 -75.17219,19.61285 -99.88585,-9.70313 -28.081232,-33.31068 -21.444149,-84.12735 11.52961,-111.52968 36.99156,-30.74128 93.08516,-23.2775 123.17351,13.35608 33.40378,40.67021 25.11237,102.04497 -15.18255,134.81735"
+     transform="matrix(1.779972,-0.71434232,0,0.88998601,339.57647,447.90355)" />
+  <g
+     id="g234-5-5-2"
+     transform="translate(529.73156,662.90891)"
+     style="fill:#afc6e9">
+    <rect
+       style="fill:#afc6e9;stroke-width:0.839407"
+       id="rect233-7-44-6"
+       width="281.12689"
+       height="262.65521"
+       x="90.101715"
+       y="172.44547" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:280.141;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3-3"
+       transform="translate(17.261427,-20.729751)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan407">WORKFLOW ENGINE
+</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan408">
+</tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan409">WORKFLOWS DEFINED AS CODE USING DSL
+</tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan410">SUPPORTS STATES, TRANSITIONS, PREDICATES, </tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan411">PERMISSIONS, AND RULES 
+</tspan><tspan
+         x="80.274536"
+         y="281.25952"
+         id="tspan412">
+</tspan><tspan
+         x="80.274536"
+         y="294.59289"
+         id="tspan413">WORKFLOW INSTANCES SERIALIZED AS JSON </tspan><tspan
+         x="80.274536"
+         y="307.92627"
+         id="tspan414">SNIPPETS WITHIN BUSINESS ENTITIES
+</tspan><tspan
+         x="80.274536"
+         y="321.25964"
+         id="tspan415">
+</tspan><tspan
+         x="80.274536"
+         y="334.59302"
+         id="tspan416">MULTIPLE WORKFLOW INSTANCES CAN DRIVE </tspan><tspan
+         x="80.274536"
+         y="347.92639"
+         id="tspan417">DIFFERENT ASPECTS OF A SINGLE ENTITY
+</tspan><tspan
+         x="80.274536"
+         y="361.25976"
+         id="tspan418">
+</tspan><tspan
+         x="80.274536"
+         y="374.59314"
+         id="tspan419">SUPPORTS CRON EXPRESSION-BASED EVENT </tspan><tspan
+         x="80.274536"
+         y="387.92651"
+         id="tspan420">PLANNING
+</tspan><tspan
+         x="80.274536"
+         y="401.25989"
+         id="tspan421">
+</tspan><tspan
+         x="80.274536"
+         y="414.59326"
+         id="tspan422">PROVIDES METADATA ABOUT AVAILABLE </tspan><tspan
+         x="80.274536"
+         y="427.92664"
+         id="tspan423">TRANSITIONS FOR CURRENT USER IN CURRENT </tspan><tspan
+         x="80.274536"
+         y="441.26001"
+         id="tspan424">STATE</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       transform="translate(26.744186,-3.4883721)"
+       id="text286"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan425">
+</tspan></text>
+  </g>
+  <g
+     id="g234-2-1-4-6"
+     transform="translate(854.30728,788.83624)"
+     style="fill:#c8b7b7">
+    <rect
+       style="fill:#cdde87;stroke-width:0.783294"
+       id="rect233-0-5-5-6"
+       width="186.7903"
+       height="104.03579"
+       x="62.328724"
+       y="192.11882" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-4-9-0-3"
+       transform="translate(-7.9405941,-0.4950495)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan426">DOCUMENT MANAGEMENT SYSTEM
+</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan427">
+</tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan428">STREAM-BASED API
+</tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan429">TWO-STEP UPLOAD
+</tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan430">PROPERTY-LEVEL SECURITY
+</tspan><tspan
+         x="80.274536"
+         y="281.25952"
+         id="tspan431">FILE-BASED STORAGE</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:178.486;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text292"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan432">
+</tspan></text>
+  </g>
+  <g
+     id="g234-5-5-7-8"
+     transform="translate(824.86672,645.98654)"
+     style="fill:#b7c8c4">
+    <rect
+       style="fill:#de87aa;stroke-width:0.74822"
+       id="rect233-7-44-4-5"
+       width="186.46512"
+       height="131.72943"
+       x="92.68792"
+       y="187.96271" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:200.592;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       id="text234-5-3-9-4"
+       transform="translate(26.744186,-3.4883721)"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan433">BATCH PROCESSING
+</tspan><tspan
+         x="80.274536"
+         y="227.92601"
+         id="tspan434">
+</tspan><tspan
+         x="80.274536"
+         y="241.25938"
+         id="tspan435">EVENT-BASED PROCESSING
+</tspan><tspan
+         x="80.274536"
+         y="254.59276"
+         id="tspan436">QUERY-BASED PROCESSING
+</tspan><tspan
+         x="80.274536"
+         y="267.92615"
+         id="tspan437">DATA IMPORT/MIGRATION
+</tspan><tspan
+         x="80.274536"
+         y="281.25952"
+         id="tspan438">DATA EXPORT/REPORTS
+</tspan><tspan
+         x="80.274536"
+         y="294.59289"
+         id="tspan439">DATA REPLICATION
+</tspan><tspan
+         x="80.274536"
+         y="307.92627"
+         id="tspan440">DATA CLEANUP</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:149.107;display:inline;fill:#000000;stroke-width:1.00157"
+       x="80.274536"
+       y="214.59264"
+       transform="translate(26.744186,-3.4883721)"
+       id="text288"><tspan
+         x="80.274536"
+         y="214.59264"
+         id="tspan441">
+</tspan></text>
+  </g>
+  <g
+     id="g234-9-2-3"
+     transform="translate(550.61646,592.18983)">
+    <rect
+       style="fill:#666666;stroke-width:0.637886"
+       id="rect233-56-9-7"
+       width="155.99167"
+       height="37.614017"
+       x="68.269318"
+       y="192.61388" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Menlo;-inkscape-font-specification:'Menlo, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;stroke-width:1.00157"
+       x="90.274536"
+       y="214.59264"
+       id="text234-2-7-1"><tspan
+         sodipodi:role="line"
+         id="tspan234-8-5-1"
+         x="90.274536"
+         y="214.59264">OPTIONAL FEATURES</tspan></text>
+  </g>
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,1158.8983,76.569862)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-8"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,573.91121,76.138423)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-2"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,83.515171,68.425552)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-23"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,82.931013,307.8711)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-23-1"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,564.40625,312.7721)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-23-15"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,1087.5877,305.20012)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-23-3"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,87.60063,614.39914)" />
+  <path
+     sodipodi:type="spiral"
+     style="fill:#4d4d4d;fill-rule:evenodd;stroke:none"
+     id="path420-23-8"
+     sodipodi:cx="-203.2258"
+     sodipodi:cy="235.48387"
+     sodipodi:expansion="1"
+     sodipodi:revolution="3"
+     sodipodi:radius="144.55969"
+     sodipodi:argument="-17.897713"
+     sodipodi:t0="0"
+     d="m -203.2258,235.48387 c 4.20516,5.90339 -5.88297,8.581 -9.81182,6.98926 -10.64694,-4.31353 -10.04498,-18.77801 -4.16669,-26.61291 10.51488,-14.01478 31.42608,-12.35049 43.41398,-1.34411 17.59273,16.1523 14.75654,44.25737 -1.47845,60.21506 -21.6387,21.26908 -57.15523,17.20735 -77.01614,-4.30103 -24.99293,-27.0661 -19.68172,-70.08517 7.1236,-93.81721 32.46483,-28.74268 83.03328,-22.1698 110.61829,9.94616 32.50798,37.84756 24.66649,95.99271 -12.76874,127.41937 -43.22045,36.28332 -108.9597,27.16894 -144.22045,-15.5913 -40.06549,-48.5869 -29.67539,-121.93201 18.41388,-161.02153 53.94889,-43.85253 134.90818,-32.18476 177.822604,21.23645 47.643145,59.30767 34.69632,147.88726 -24.059014,194.62368"
+     transform="matrix(0.15747336,0,0,0.15747336,616.25959,769.21036)" />
+</svg>

@@ -1,0 +1,38 @@
+
+apply plugin: 'java'
+
+dependencies{
+    api project(':config')
+    api project(':generic-resolver')
+    api project(':gratex-rql-parser')
+
+    implementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+
+    api group: 'org.apache.groovy', name: 'groovy-sql', version: project.groovyVersion
+    api group: 'org.apache.groovy', name: 'groovy-templates', version: project.groovyVersion
+
+    api group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: project.jacksonVersion
+    api group: 'com.google.guava', name: 'guava', version: project.guavaVersion
+
+    if(project.mongoImpl){
+        api project(':'+project.mongoImpl)
+    }else {
+        implementation group: 'org.mongodb', name: 'mongodb-driver-sync', version: project.mongoDriverVersion
+    }
+
+    compileOnly group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    compileOnly group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+
+    testImplementation group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    testImplementation group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+
+test {
+    useJUnitPlatform()
+}
+

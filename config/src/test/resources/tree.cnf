@@ -1,0 +1,9 @@
+a{
+    b{ = 1  // comment
+        c = "str"
+        c.d = xyz
+    }  /*
+        other comment
+    */
+    d/e = -1
+}

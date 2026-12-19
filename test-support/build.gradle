@@ -1,0 +1,18 @@
+apply plugin: 'groovy'
+
+dependencies {
+    api project(":interfaces")
+
+    api group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test {
+    useJUnitPlatform()
+}
+
+jar {
+    enabled = true
+}

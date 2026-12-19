@@ -1,0 +1,7 @@
+start
+	<%= json.print() %>
+	<% for( e in _ ){ %>
+		a > $e.policyNumber < 
+		b > <%= xPath.select(e,'/policyNumber') %> <
+	<% } %>
+end

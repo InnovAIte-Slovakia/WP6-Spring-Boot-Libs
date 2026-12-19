@@ -1,0 +1,28 @@
+project.group = 'com.gratex.logbook'
+
+dependencies {
+    api(platform("org.springframework.boot:spring-boot-dependencies:${project.bootVersion}"))
+    api(platform("org.zalando:logbook-bom:${project.zalandoLogbook}"))
+
+    compileOnly "org.projectlombok:lombok"
+    annotationProcessor "org.projectlombok:lombok:${project.lombokVersion}"
+
+    api project(":logbook-spring")
+    api "org.zalando:logbook-api"
+    api "org.zalando:logbook-json"
+    implementation "org.zalando:logbook-core"
+
+    implementation "org.springframework:spring-context"
+    api "jakarta.servlet:jakarta.servlet-api"
+    api "jakarta.annotation:jakarta.annotation-api"
+
+    api("org.opensearch.client:opensearch-java:${project.opensearchClientVersion}") {
+        // Maven pom exclusions: commons-logging (replicated per Ruling)
+        exclude group: 'commons-logging', module: 'commons-logging'
+    }
+    implementation "org.apache.httpcomponents.client5:httpclient5:${project.httpclient5Version}"
+    api "jakarta.json:jakarta.json-api:${project.jakartaJsonApiVersion}"
+
+    implementation "io.opentelemetry:opentelemetry-api:${project.opentelemetryVersion}"
+    implementation "tools.jackson.core:jackson-databind"
+}

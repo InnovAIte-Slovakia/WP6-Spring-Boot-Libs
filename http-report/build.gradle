@@ -1,0 +1,36 @@
+apply plugin: 'groovy'
+
+/*
+apply plugin: 'com.gratex.meta.compiler'
+
+if ( project.hasProperty('metaCompilerDir') && project.metaCompilerDir) {
+    metaCompiler {
+        metaSource = project.metaCompilerDir
+        compile = false
+    }
+}
+*/
+
+tasks.withType(GroovyCompile).configureEach {
+    groovyOptions.parameters = true
+}
+
+dependencies{
+    api project(":core")
+    api project(':core-batch')
+    api project(':core-workflow')
+    api project(':http-json')
+    api project(':http-json-mongo')
+    api project(':mongo-repository')
+    api project(":core-report")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

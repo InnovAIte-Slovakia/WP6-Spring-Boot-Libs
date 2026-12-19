@@ -1,0 +1,21 @@
+
+plugins.apply('java')
+plugins.apply('java-library')
+plugins.apply('maven-publish')
+
+
+//project.version = '1.0.1'
+project.group = 'com.gratex.bl.boot'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    api("org.springframework.boot:spring-boot-starter-web:" + project.bootVersion)
+
+    implementation group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+
+}
+
+//sourceCompatibility = JavaVersion.VERSION_11

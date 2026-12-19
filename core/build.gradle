@@ -1,0 +1,89 @@
+plugins {
+    id 'io.freefair.lombok'
+}
+
+apply plugin: 'groovy'
+
+//apply plugin: 'com.gratex.meta.compiler'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+//if ( project.hasProperty('metaCompilerDir') && project.metaCompilerDir) {
+//    metaCompiler {
+//        metaSource = project.metaCompilerDir
+//        compile = false
+//    }
+//}
+
+dependencies {
+
+    //implementation group: 'co.elastic.apm', name: 'apm-agent-attach', version: '1.5.0'
+
+    api project(":interfaces")
+    api project(":core-utils")
+
+    implementation("org.springframework.boot:spring-boot-starter-web:" + project.bootVersion)
+
+   // conflicts with everything
+   implementation(platform("org.zalando:logbook-bom:${zalandoLogbook}"))
+   api(platform("org.zalando:logbook-bom:${zalandoLogbook}"))
+   api "org.zalando:logbook-spring-boot-starter"
+   api project(":logbook-spring-boot-autoconfigure")
+   implementation "org.zalando:logbook-logstash"
+   implementation "org.zalando:logbook-okhttp"
+   implementation "org.zalando:logbook-httpclient5"
+   implementation project(":logbook-spring")
+   api project(":logbook-loki")
+   api project(":logbook-opensearch")
+
+//    implementation platform('org.zalando:logbook-bom:3.3.0')
+//    api platform('org.zalando:logbook-bom:3.3.0')
+//    implementation platform('com.gratex.logbook:logbook-bom:1.0.0-SNAPSHOT')
+//    api platform('com.gratex.logbook:logbook-bom:1.0.0-SNAPSHOT')
+
+//    api 'org.zalando:logbook-spring-boot-starter'
+//    implementation 'org.zalando:logbook-logstash'
+//    api 'com.gratex.logbook:logbook-spring-boot-autoconfigure'
+//    api 'org.zalando:logbook-okhttp2'
+
+//    api platform('org.zalando:logbook-bom:3.5.0')
+//    api platform('com.gratex.logbook:logbook-bom:1.2.0-SNAPSHOT')
+//
+//    api 'org.zalando:logbook-spring-boot-starter'
+//    implementation 'org.zalando:logbook-logstash'
+//    api 'com.gratex.logbook:logbook-spring-boot-autoconfigure'
+
+    // logback expression support
+   implementation group: 'org.codehaus.janino', name: 'janino', version: '3.1.12'
+
+
+    api group: 'com.google.guava', name: 'guava', version: project.guavaVersion
+    implementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+    api group: 'com.ibm.icu', name: 'icu4j', version: '63.1'
+
+    api("org.springframework.security:spring-security-core:" + project.springVersion)
+
+//    implementation(platform('org.springframework.cloud:spring-cloud-dependencies:2023.0.0'))
+//    implementation 'org.springframework.cloud:spring-cloud-commons'
+//    implementation 'org.springframework.cloud:spring-cloud-starter-kubernetes-client-config'
+    implementation group: 'org.springframework.cloud', name: 'spring-cloud-commons', version: project.springCloudVersion
+    // implementation "org.springframework.cloud:spring-cloud-starter-bootstrap"
+    implementation group: 'org.springframework.cloud', name: 'spring-cloud-starter-kubernetes-client-config', version: project.springCloudKubernetesVersion
+
+    // https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/index.html
+    implementation group: 'org.springframework.boot', name: 'spring-boot-starter-oauth2-resource-server', version: project.springOauth2ClientVersion
+
+    compileOnly ("org.springframework.boot:spring-boot-starter-security:" + project.bootVersion)
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+
+    testImplementation project(':test-support')
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

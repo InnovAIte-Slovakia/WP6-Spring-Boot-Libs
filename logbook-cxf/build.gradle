@@ -1,0 +1,14 @@
+project.group = 'com.gratex.logbook'
+
+dependencies {
+    api(platform("org.springframework.boot:spring-boot-dependencies:${project.bootVersion}"))
+    api(platform("org.zalando:logbook-bom:${project.zalandoLogbook}"))
+
+    compileOnly "org.projectlombok:lombok"
+    annotationProcessor "org.projectlombok:lombok:${project.lombokVersion}"
+
+    api "org.zalando:logbook-api"
+    api "org.apache.cxf:cxf-core:${project.cxfCoreVersion}"
+    api "commons-io:commons-io:${project.commonsIoCxfVersion}"
+    api "org.apache.httpcomponents:httpcore:${project.httpcoreVersion}"
+}

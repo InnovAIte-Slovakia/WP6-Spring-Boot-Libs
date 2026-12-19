@@ -1,0 +1,44 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(':rql-db')
+
+//    api group: 'com.zaxxer', name: 'HikariCP', version: '5.0.1'
+//    implementation group: 'org.apache.commons', name: 'commons-dbcp2', version: '2.9.0'
+
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+
+    implementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+
+    // api group: 'com.microsoft.sqlserver', name: 'mssql-jdbc', version: '9.4.0.jre8'
+
+    api group: 'org.apache.groovy', name: 'groovy-sql', version: project.groovyVersion
+
+
+    //implementation group: 'org.hibernate', name: 'hibernate-core', version: '5.4.6.Final'
+    //implementation 'io.opentracing:opentracing-api:0.33.0'
+
+    compileOnly group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    compileOnly group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+    testImplementation group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    testImplementation group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+    compileOnly group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+    testImplementation group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+
+    compileOnly group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+    testImplementation group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}

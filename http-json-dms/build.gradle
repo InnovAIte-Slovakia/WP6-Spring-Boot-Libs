@@ -1,0 +1,22 @@
+
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+tasks.withType(GroovyCompile).configureEach {
+    groovyOptions.parameters = true
+}
+
+dependencies {
+    api project(":core")
+    api project(":http-json")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

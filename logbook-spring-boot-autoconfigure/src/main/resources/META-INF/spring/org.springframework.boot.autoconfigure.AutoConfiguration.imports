@@ -1,0 +1,2 @@
+com.gratex.logbook.autoconfigure.LogbookAutoConfiguration
+com.gratex.logbook.autoconfigure.jms.ArtemisAutoConfiguration

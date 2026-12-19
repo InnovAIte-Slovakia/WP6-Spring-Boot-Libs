@@ -1,0 +1,53 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+
+    api project(":core")
+
+    //implementation("org.docx4j:docx4j-core:11.5.2")
+    implementation("org.docx4j:docx4j-JAXB-ReferenceImpl:11.5.2")
+
+    //implementation group: 'com.itextpdf', name: 'itextpdf', version: '5.5.13'
+    implementation group: 'org.apache.groovy', name: 'groovy-xml', version: project.groovyVersion
+
+//  implementation group: 'jakarta.xml.bind', name: 'jakarta.xml.bind-api', version: '4.0.2'
+//  implementation group: 'com.sun.xml.bind', name: 'jaxb-impl', version: '4.0.5'
+//  implementation group: 'org.glassfish.jaxb', name: 'jaxb-core', version: '2.3.0.1'
+
+    implementation group: 'org.jsoup', name: 'jsoup', version: project.jsoupVersion
+
+    implementation group: 'org.apache.httpcomponents.client5', name: 'httpclient5', version: project.httpclient5Version
+
+    //implementation group: 'com.github.livesense-gtx', name: 'jodconverter-core', version: '1.1.2'
+    api project(':jodconverter')
+
+    implementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+
+    compileOnly group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+    testImplementation group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+
+    testImplementation group: 'org.apache.poi', name: 'poi-ooxml', version: project.poiVersion
+
+    testImplementation group: 'com.fasterxml.jackson.core', name: 'jackson-core', version: project.jacksonVersion
+    testImplementation group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: project.jacksonVersion
+
+    testImplementation group: 'com.google.guava', name: 'guava', version: project.guavaVersion
+
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}
+
+tasks.named('test') {
+    enabled = false
+}

@@ -1,0 +1,13 @@
+a = [4, 5]
+b = [3:'c', 4:'d', 'x':'z']
+
+c.b = 'w'
+
+c.c = '1'
+
+search {
+	default = "a"
+	report = "1"
+	
+	x = "1"
+}

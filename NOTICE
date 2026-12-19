@@ -1,0 +1,10 @@
+Spring Boot Libs
+Copyright 2026 Gratex International
+
+This product was developed as part of the InnovAIte project
+(https://www.innovaite.sk/), InnovAIte Slovakia, funded by the
+European Union NextGenerationEU.
+
+This product includes software developed by third parties, among them
+Spring Boot, Apache Groovy, LangChain4j, the PostgreSQL, MS SQL, Oracle JDBC drivers and
+the OpenTelemetry Java agent, each under its own license.

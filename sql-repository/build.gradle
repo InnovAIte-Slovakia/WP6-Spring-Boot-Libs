@@ -1,0 +1,25 @@
+
+apply plugin: 'java'
+//apply plugin: 'maven'
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+dependencies {
+    //implementation group: 'org.apache.commons', name: 'commons-dbcp2', version: '2.9.0'
+    if(project.mongoImpl == 'driver-sqlserver'){
+        api project(':'+project.mongoImpl)
+        api project(':mongo-sqlserver')
+    } else if ( project.mongoImpl == 'driver-oracle') {
+        api project(':' + project.mongoImpl)
+        api project(':mongo-oracle')
+    } else if ( project.mongoImpl == 'driver-postgresql') {
+        api project(':' + project.mongoImpl)
+        api project(':mongo-postgresql')
+    } else {
+        implementation group: 'org.mongodb', name: 'mongodb-driver-sync', version: project.mongoDriverVersion
+        api project(':mongo-native')
+    }
+    api project(":mongo-base")
+}

@@ -1,0 +1,10 @@
+
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+
+dependencies {
+    api project(":core-report")
+    api project(":mongo-base")
+    api project(":sql-repository")
+}

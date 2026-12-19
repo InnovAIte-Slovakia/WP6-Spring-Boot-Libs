@@ -1,0 +1,39 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(":interfaces")
+    if(project.hasProperty('eventlImpl')){
+        api project(":"+project.eventlImpl)
+    }else {
+        api project(":events")
+    }
+
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+
+    api group: 'com.esotericsoftware', name: 'kryo', version: '5.6.2'
+    api group: 'com.h2database', name: 'h2-mvstore', version: '2.3.232'
+    //implementation group: 'org.fusesource.leveldbjni', name: 'leveldbjni-all', version: '1.8'
+
+    api group: 'com.google.guava', name: 'guava', version: project.guavaVersion
+
+    compileOnly group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+    testImplementation group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}
+
+test {
+    useJUnitPlatform()
+}

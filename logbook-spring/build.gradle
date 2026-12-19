@@ -1,0 +1,20 @@
+project.group = 'com.gratex.logbook'
+
+dependencies {
+    api(platform("org.springframework.boot:spring-boot-dependencies:${project.bootVersion}"))
+    api(platform("org.zalando:logbook-bom:${project.zalandoLogbook}"))
+
+    compileOnly "org.projectlombok:lombok"
+    annotationProcessor "org.projectlombok:lombok:${project.lombokVersion}"
+
+    api "org.zalando:logbook-api"
+    api "org.zalando:logbook-servlet"
+    implementation "org.zalando:logbook-common"
+    implementation "org.zalando:logbook-core"
+
+    implementation "org.springframework.boot:spring-boot-starter-web"
+    implementation "org.springframework:spring-jms"
+
+    api "jakarta.servlet:jakarta.servlet-api"
+    api "jakarta.jms:jakarta.jms-api"
+}

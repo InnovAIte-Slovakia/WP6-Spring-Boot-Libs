@@ -1,0 +1,28 @@
+project.group = 'com.gratex.logbook'
+
+dependencies {
+    api(platform("org.springframework.boot:spring-boot-dependencies:${project.bootVersion}"))
+    api(platform("org.zalando:logbook-bom:${project.zalandoLogbook}"))
+
+    compileOnly "org.projectlombok:lombok"
+    annotationProcessor "org.projectlombok:lombok:${project.lombokVersion}"
+
+    api "org.springframework.boot:spring-boot-autoconfigure"
+    api "org.zalando:logbook-api"
+    api "org.zalando:logbook-spring-boot-autoconfigure"
+    implementation "tools.jackson.core:jackson-databind"     // LogbookAutoConfiguration imports tools.jackson.databind.ObjectMapper (provided scope transitively absent)
+
+    api project(":logbook-loki")
+    api project(":logbook-opensearch")
+
+    // Maven `optional` → compileOnly (nesmú prenikať do runtime classpath voči core)
+    compileOnly project(":logbook-cxf")
+    compileOnly "org.apache.cxf:cxf-core:${project.cxfCoreVersion}"
+    compileOnly "org.springframework.boot:spring-boot-starter-artemis"
+    compileOnly "org.springframework.boot:spring-boot-starter-security"
+    compileOnly "org.messaginghub:pooled-jms"
+    compileOnly "jakarta.jms:jakarta.jms-api"
+    // Maven compile-scope leak via logbook-spring→starter-web: Boot 4 modularization split out
+    // spring-boot-jackson (JacksonAutoConfiguration) a spring-webmvc (WebMvcConfigurer, InterceptorRegistry)
+    compileOnly "org.springframework.boot:spring-boot-starter-web"
+}

@@ -1,0 +1,15 @@
+.directory
+.gradle
+.idea/
+*.iml
+target/
+bin/
+build/
+out/
+.settings/
+.vscode/
+.project
+.classpath
+caches
+daemon
+native

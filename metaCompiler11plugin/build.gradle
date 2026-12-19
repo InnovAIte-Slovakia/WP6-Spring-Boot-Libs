@@ -1,0 +1,33 @@
+
+// https://docs.gradle.org/current/userguide/custom_plugins.html
+
+plugins {
+    id 'groovy'
+    id 'maven-publish'
+    id 'java-gradle-plugin'
+}
+
+repositories {
+    mavenCentral()
+}
+
+group = 'com.gratex.bl'
+version = '1.0.23'
+
+java.sourceCompatibility = JavaVersion.VERSION_21
+java.targetCompatibility = JavaVersion.VERSION_21
+
+gradlePlugin {
+    plugins {
+        create("metaCompilerPlugin") {
+            id = 'com.gratex.meta.compiler'
+            implementationClass = 'com.gratex.meta.compiler.MetaCompilerPlugin'
+            displayName = 'metaCompilerPlugin'
+        }
+    }
+}
+
+dependencies {
+    implementation group: 'org.javassist', name: 'javassist', version: '3.33.0-GA'
+}
+

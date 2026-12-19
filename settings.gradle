@@ -1,0 +1,85 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+    plugins {
+        id 'io.freefair.lombok' version '9.8.2'
+    }
+}
+
+include 'generic-resolver'
+include 'gratex-rql-parser'
+include 'config'
+include 'gratex-rql-mongo'
+include 'interfaces'
+include 'core'
+include 'core-utils'
+include 'cache'
+include 'events'
+include 'core-batch'
+include 'http-json'
+include 'stream-xlsx'
+include 'http-json-dms'
+include 'core-batch'
+include 'dms-fs'
+include 'mail'
+include 'rql'
+include 'rql-db'
+include 'openid-security'
+include 'mongo-repository'
+include 'docx-eval'
+include 'core-workflow'
+include 'core-workflow-task'
+include 'sql-repository'
+include 'sql-xlsx'
+include 'tools-doc'
+include 'http-recaptcha'
+include 'http-json-mongo'
+include 'core-workflow'
+include 'jodconverter'
+include 'core-json'
+include 'http-client5'
+include 'metaCompiler11'
+include 'mongo-base'
+include 'test-support'
+
+include 'telemetry'
+include 'core-report'
+include 'http-report'
+include 'core-test'
+include 'xlsx-import'
+include 'holiday-calendar'
+
+
+//if ( mongoImpl == 'driver-mongo'){
+//    //include 'demo-app-mongo'
+//    include 'mongo-native'
+//    include 'driver-mongo'
+//} else {
+//    include 'mongo-sql'
+//    include 'driver-base'
+//}
+//
+//if ( mongoImpl == 'driver-sqlserver'){
+//    include 'driver-sqlserver'
+//    include 'mongo-sqlserver'
+//}
+//
+//if ( mongoImpl == 'driver-oracle'){
+//    include 'driver-oracle'
+//    include 'mongo-oracle'
+//}
+
+include 'driver-base'
+include 'mongo-sql'
+include 'driver-postgresql'
+include 'mongo-postgresql'
+
+// logbook-auditlog migration subprojects (sources copied in the same commit — Gradle 9.6 strict include)
+include 'logbook-spring'
+include 'logbook-cxf'
+include 'logbook-loki'
+include 'logbook-opensearch'
+include 'logbook-spring-boot-autoconfigure'
+
+

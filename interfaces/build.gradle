@@ -1,0 +1,60 @@
+plugins {
+    id 'io.freefair.lombok'
+}
+
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+sourceSets.test.java.srcDirs = []
+sourceSets.test.groovy.srcDirs += ["src/test/java"]
+
+dependencies {
+    api project(":rql")
+
+    api group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+
+    //implementation group: 'co.elastic.apm', name: 'apm-agent-api', version: '1.5.0'
+
+    // I dont need this. But app cannot start without it
+    api group: 'org.springframework', name: 'spring-tx', version: project.springVersion
+
+    api("org.springframework.boot:spring-boot-starter-web:" + project.bootVersion)
+    api("org.springframework.boot:spring-boot-starter-security:" + project.bootVersion)
+    api("org.springframework.boot:spring-boot-starter-jackson:" + project.bootVersion)
+
+    api 'io.opentelemetry:opentelemetry-api:1.43.0'
+    //api 'io.opentelemetry:opentelemetry-extension-annotations:1.43.0'
+    api 'io.opentelemetry:opentelemetry-exporter-otlp:1.43.0'
+//    api 'io.micrometer:micrometer-registry-jmx:1.9.3'
+
+/*    api 'io.opentracing:opentracing-api:0.33.0'
+
+    api 'io.opentracing:opentracing-util:0.33.0'
+    api 'io.opentracing.contrib:opentracing-tracerresolver:0.1.8'
+
+    api 'de.codecentric:chaos-monkey-spring-boot:2.1.1'
+    api 'io.micrometer:micrometer-registry-jmx:1.9.3'
+    api 'io.micrometer:micrometer-registry-elastic:1.9.1'*/
+
+    api group: 'org.apache.commons', name: 'commons-lang3', version: project.commonsLang3Version
+
+    api group: 'io.github.resilience4j', name: 'resilience4j-all', version: '1.3.1'
+  //  api 'com.machinezoo.noexception:noexception:1.4.4'
+  //  api group: 'com.github.ben-manes.caffeine', name: 'caffeine', version: '2.8.1'
+  //  api group: 'org.clojure', name: 'clojure', version: '1.10.3'
+
+    //api group: 'net.openhft', name: 'compiler', version: '2.4.1'
+    api project(":metaCompiler11")
+    api project(':'+project.mongoImpl)
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testImplementation project(':test-support')
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

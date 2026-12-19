@@ -1,0 +1,47 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(':rql-db')
+    api project(':driver-base')
+
+//    implementation group: 'com.zaxxer', name: 'HikariCP', version: '5.0.1'
+
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: '3.2.1'
+
+    implementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+
+    implementation group: 'org.postgresql', name: 'postgresql', version: '42.6.0'
+
+    api group: 'org.apache.groovy', name: 'groovy-sql', version: project.groovyVersion
+
+    compileOnly group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    compileOnly group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+    testImplementation group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    testImplementation group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+    compileOnly group: 'org.slf4j', name: 'slf4j-api', version: '1.7.25'
+    testImplementation group: 'org.slf4j', name: 'slf4j-api', version: '1.7.25'
+
+    compileOnly group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+    testImplementation group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: '4.10.0'
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: '3.2.14'
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}

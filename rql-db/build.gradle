@@ -1,0 +1,23 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(":gratex-rql-parser")
+
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+
+    compileOnly group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+    testImplementation group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}

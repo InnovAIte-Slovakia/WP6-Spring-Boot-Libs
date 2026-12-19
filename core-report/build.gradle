@@ -1,0 +1,22 @@
+
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+dependencies {
+
+    api group: 'org.apache.commons', name: 'commons-csv', version: project.commonsCsvVersion
+
+    api project(":core")
+    api project(":stream-xlsx")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

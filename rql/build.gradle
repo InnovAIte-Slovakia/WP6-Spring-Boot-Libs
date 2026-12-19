@@ -1,0 +1,31 @@
+plugins {
+    id 'io.freefair.lombok'
+}
+
+apply plugin: 'groovy'
+
+dependencies {
+    api project(':gratex-rql-mongo')
+
+    compileOnly platform("org.springframework.boot:spring-boot-dependencies:${project.bootVersion}")
+    compileOnly "jakarta.annotation:jakarta.annotation-api"
+    compileOnly group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    compileOnly group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+
+    testImplementation group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+    testImplementation group: 'org.springframework', name: 'spring-webmvc', version: project.springVersion
+    testImplementation group: 'jakarta.servlet', name: 'jakarta.servlet-api', version: project.servletApiVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+
+    if (project.mongoImpl) {
+        api project(':' + project.mongoImpl)
+    } else {
+        implementation group: 'org.mongodb', name: 'mongodb-driver-sync', version: project.mongoDriverVersion
+    }
+}
+
+tasks.test {
+    useJUnitPlatform()
+}

@@ -1,0 +1,37 @@
+/*
+buildscript {
+    repositories {
+        dependencies {
+            classpath "io.freefair.gradle:lombok-plugin:8.4"
+        }
+    }
+}
+*/
+
+apply plugin: 'groovy'
+//apply plugin: "io.freefair.lombok"
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(":core")
+
+    // https://javaee.github.io/javamail/
+    api group: 'com.sun.mail', name: 'javax.mail', version: '1.6.2'
+    api group: 'commons-io', name: 'commons-io', version: '2.6'
+    implementation group: 'org.jsoup', name: 'jsoup', version: project.jsoupVersion
+
+    testImplementation project(":core")
+
+    testImplementation project(":dms-fs")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+    testImplementation group: 'de.saly', name: 'javamail-mock2-fullmock', version: '0.5-beta4'
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

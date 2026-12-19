@@ -1,0 +1,29 @@
+
+apply plugin: 'groovy'
+
+dependencies {
+    api project(":interfaces")
+    if(project.hasProperty('eventlImpl')){
+        api project(":"+project.eventlImpl)
+    }else {
+        api project(":events")
+    }
+    api project(":core")
+    
+    api project(":http-json")
+  //  api project(":http-rest-client")
+
+    api group: 'com.google.guava', name: 'guava', version: project.guavaVersion
+//    api("org.codehaus.groovy.modules.http-builder:http-builder:0.7.1"){
+//        exclude group: 'xerces', module: 'xercesImpl'
+//        exclude group: 'xml-apis', module: 'xml-apis'
+//    }
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

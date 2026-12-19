@@ -1,0 +1,37 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(":interfaces")
+    api project(':rql-db')
+
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+
+    compileOnly group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+    testImplementation group: 'org.apache.groovy', name: 'groovy', version: project.groovyVersion
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: '4.10.0'
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+
+    if(project.hasProperty('eventlImpl')){
+        testImplementation project(":"+project.eventlImpl)
+    }else {
+        testImplementation project(":events")
+    }
+    //testImplementation project(':core-hazelcast')
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

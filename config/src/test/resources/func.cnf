@@ -1,0 +1,13 @@
+targetStatus = [
+  resolve : com.gratex.bl.global.wf.workflow.domain.model.Status,
+  expand : [ name ]
+]
+
+ifSelect(bl#/common/codetable/status#script) = [scriptName, _revision]
+
+targetStatus2 = [
+  expand : [ name ]
+]
+
+ifSelect(bl#/common%codetable$status.script2) = [scriptName, _dateTo]
+

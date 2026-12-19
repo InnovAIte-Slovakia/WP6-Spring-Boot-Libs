@@ -1,0 +1,7 @@
+apply plugin: 'groovy'
+
+dependencies {
+    implementation 'org.clojure:clojure:1.10.0'
+
+    api project(":interfaces")
+}

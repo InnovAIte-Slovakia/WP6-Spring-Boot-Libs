@@ -1,0 +1,13 @@
+
+apply plugin: 'java'
+
+dependencies{
+    implementation group: 'org.antlr', name: 'antlr4-runtime', version: project.antlr4Version
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

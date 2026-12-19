@@ -1,0 +1,86 @@
+plugins {
+    id 'io.freefair.lombok'
+}
+
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+tasks.withType(GroovyCompile).configureEach {
+    groovyOptions.parameters = true
+}
+dependencies {
+
+    // https://mvnrepository.com/artifact/com.github.erosb/everit-json-schema
+    implementation group: 'com.github.erosb', name: 'everit-json-schema', version: '1.14.1'
+
+//    implementation group: 'com.github.everit-org.json-schema', name: 'org.everit.json.schema', version: '1.14.1'
+//    //implementation 'com.github.everit-org.json-schema:org.everit.json.schema:1.14.1'
+//    //implementation group: 'org.everit.json', name: 'org.everit.json.schema', version: '1.4.1'
+//    implementation( files('lib/org.everit.json.schema-1.14.1.jar') )
+//    implementation 'org.json:json:20220320'
+//    implementation ('commons-validator:commons-validator:1.7'){
+//        exclude group: 'commons-beanutils', module: 'commons-beanutils'
+//    }
+//    implementation 'com.damnhandy:handy-uri-templates:2.1.8'
+//    implementation 'com.google.re2j:re2j:1.6'
+
+    implementation group: 'com.github.java-json-tools', name: 'json-schema-validator', version: '2.2.14'
+ //   implementation group: 'com.github.everit-org.json-schema', name: 'org.everit.json.schema', version: '1.11.0'
+
+    api group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+    api group: 'org.apache.groovy', name: 'groovy-templates', version: project.groovyVersion
+
+    implementation("org.springframework.boot:spring-boot-starter-security:" + project.bootVersion)
+    implementation("org.springframework.boot:spring-boot-starter-web:" + project.bootVersion)
+
+//    implementation 'org.zalando:logbook-spring-boot-starter:2.14.0'
+//    implementation 'org.zalando:logbook-logstash:2.14.0'
+
+    //implementation group: 'net.sourceforge.plantuml', name: 'plantuml', version: '8059'
+  //  implementation group: 'tools-doc', name: 'tools-doc', version: '0.4.14'
+
+ //   implementation group: 'com.github.fge', name: 'json-patch', version: '1.9'
+    implementation group: 'org.apache.commons', name: 'commons-csv', version: project.commonsCsvVersion
+
+    // compileOnly group: 'org.aspectj', name: 'aspectjrt', version: '1.9.9.1'
+
+    api project(":interfaces")
+    api project(":core")
+    api project(":core-json")
+    api project(":rql")
+    api project(":xlsx-import")
+    if(project.hasProperty('eventlImpl')){
+        api project(":"+project.eventlImpl)
+    }else {
+        api project(":events")
+    }
+    //api project(":core-json")
+    //api project(":tools-doc")
+
+    if(project.mongoImpl == 'driver-sqlserver'){
+        api project(':mongo-sqlserver')
+    } else if ( project.mongoImpl == 'driver-oracle') {
+        api project(':mongo-oracle')
+    } else if ( project.mongoImpl == 'driver-postgresql') {
+        api project(':mongo-postgresql')
+    } else {
+        api project(':mongo-native')
+    }
+
+  //  api project(":groovy-ast")
+
+    //implementation 'io.opentracing.contrib:opentracing-spring-web:4.1.0'
+
+    api("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.0.1")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

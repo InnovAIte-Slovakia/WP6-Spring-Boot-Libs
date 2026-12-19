@@ -1,0 +1,17 @@
+{
+  "txt" : "txt",
+
+  "txtArr" : ["txt1", "txt2"],
+
+  "txtArr1" : [],
+
+  "txtObj" : [
+    {
+      "txt" : "txta"
+    },
+    {
+      "txt" : "txtb"
+    }
+  ]
+
+}

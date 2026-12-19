@@ -1,0 +1,43 @@
+
+plugins {
+    id 'io.freefair.lombok'
+}
+
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+dependencies {
+
+    api project(":core")
+
+    implementation("org.springframework.boot:spring-boot-starter-web:" + project.bootVersion)
+
+    if(project.mongoImpl == 'driver-sqlserver'){
+        api project(':'+project.mongoImpl)
+        api project(':mongo-sqlserver')
+    } else if ( project.mongoImpl == 'driver-oracle') {
+        api project(':' + project.mongoImpl)
+        api project(':mongo-oracle')
+    } else if ( project.mongoImpl == 'driver-postgresql') {
+        api project(':' + project.mongoImpl)
+        api project(':mongo-postgresql')
+    } else {
+        implementation group: 'org.mongodb', name: 'mongodb-driver-sync', version: project.mongoDriverVersion
+        api project(':mongo-native')
+    }
+
+    testImplementation project(":cache")
+    testImplementation project(":test-support")
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+    testImplementation('org.springframework.boot:spring-boot-starter-test:' + project.bootVersion)
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

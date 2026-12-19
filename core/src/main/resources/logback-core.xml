@@ -1,0 +1,38 @@
+<included>
+
+    <appender name="ROLLING" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <filter class="com.gratex.bl.log.CoreFilter" />
+
+        <file>${user.home}/logs/bl.log</file>
+        <append>true</append>
+        <immediateFlush>true</immediateFlush>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.FixedWindowRollingPolicy">
+            <fileNamePattern>${user.home}/logs/bl.%i.log</fileNamePattern>
+
+            <minIndex>1</minIndex>
+            <maxIndex>5</maxIndex>
+        </rollingPolicy>
+
+        <triggeringPolicy class="ch.qos.logback.core.rolling.SizeBasedTriggeringPolicy">
+            <maxFileSize>20MB</maxFileSize>
+        </triggeringPolicy>
+
+        <encoder>
+            <pattern>[%d{"yyy-MM-dd HH:mm:ss,SSS z", UTC}] %-5level [${appName}] [%thread] %logger{35} - %X{serverCallId} %X{clientCallId} %X{correlationId} %X{userId} %X{httpStatus} - %msg %n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="ROLLING" />
+    </root>
+
+    <logger name="org.docx4j" level="ERROR" additivity="false">
+        <appender-ref ref="STDOUT" />
+    </logger>
+
+    <logger name="org.mongodb" level="WARN" additivity="false">
+        <appender-ref ref="ROLLING" />
+    </logger>
+
+</included>

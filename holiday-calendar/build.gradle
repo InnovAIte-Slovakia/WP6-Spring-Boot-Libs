@@ -1,0 +1,19 @@
+
+apply plugin: 'java'
+
+dependencies {
+    api project(":core")
+    api project(":http-json")
+    api project(":http-client5")
+//    api project(":http-rest-client")
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

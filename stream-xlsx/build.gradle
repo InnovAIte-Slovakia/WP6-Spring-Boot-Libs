@@ -1,0 +1,35 @@
+
+apply plugin: 'scala'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+
+    api( group : 'xalan', name:'xalan', version:'2.7.3')
+    api( group : 'xalan', name:'serializer', version:'2.7.3')
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+    api group: 'org.apache.poi', name: 'poi-ooxml', version: project.poiVersion
+
+    api group: 'org.apache.groovy', name: 'groovy-templates', version: project.groovyVersion
+    testImplementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+
+    compileOnly group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+    testImplementation group: 'org.slf4j', name: 'slf4j-api', version: project.slf4jVersion
+
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+    testImplementation group: 'org.apache.commons', name: 'commons-csv', version: project.commonsCsvVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

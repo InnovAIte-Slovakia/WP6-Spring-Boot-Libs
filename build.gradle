@@ -1,0 +1,137 @@
+subprojects {
+
+    def ver = '1.2.3'
+
+    project.version = ver
+    project.group = 'com.gratex.bl.boot'
+
+    project.plugins.apply('java')
+    project.plugins.apply('java-library')
+
+    if (!project.name.startsWith('logbook-')) {
+        project.plugins.apply('maven-publish')
+    }
+
+    project.ext.bootLibVersion = null
+    project.ext.mongoImpl = 'driver-postgresql'
+
+    project.ext.bootVersion = '4.1.1'
+    project.ext.springVersion = '7.0.4'
+//    project.ext.springSecurityVersion = '6.4.4'
+//    project.ext.springOauth2Version = '3.4.4'
+    project.ext.springOauth2ClientVersion = '4.1.1'
+    project.ext.springCloudVersion = '5.0.3'
+    project.ext.springCloudKubernetesVersion = '5.0.3'
+
+
+    project.ext.groovyVersion = '5.0.8'
+    project.ext.jacksonVersion = '2.21.5'
+    project.ext.mongoDriverVersion = '5.4.0'
+
+    project.ext.scalaVersion = '3.8.4'
+
+    project.ext.guavaVersion = '33.7.2-jre'
+    project.ext.jsoupVersion = '1.23.2'
+    project.ext.httpclient5Version = '5.6.5'
+    project.ext.servletApiVersion = '6.1.0'
+    project.ext.slf4jVersion = '2.0.20'
+
+    project.ext.poiVersion = '5.5.1'
+    project.ext.commonsCsvVersion = '1.14.0'
+    project.ext.commonsLang3Version = '3.17.0'
+    project.ext.antlr4Version = '4.13.2'
+
+    project.ext.junitVersion = '6.0.3'
+    project.ext.scalaTestVersion = '3.2.19'
+    project.ext.mockitoVersion = '5.17.0'
+
+    project.ext.logstashLogbackEncoder = "8.1"
+
+    project.ext.mongoImpl = 'driver-postgresql'
+    project.ext.zalandoLogbook = "4.0.4"
+    project.ext.gratexLogbook = "2.0.1"
+
+    project.ext.zalandoLogbook = "4.0.4"
+    project.ext.lombokVersion = '1.18.46'
+    // logbook-auditlog snapshot sb-4.0/main @ d4d0879 (== tag 2.0.1)
+    project.ext.cxfCoreVersion = '4.1.5'
+    project.ext.tinylokiVersion = '1.1.8'
+    project.ext.opentelemetryVersion = '1.60.0'
+    project.ext.opensearchClientVersion = '3.8.0'
+    project.ext.jakartaJsonApiVersion = '2.0.1'
+    project.ext.httpcoreVersion = '4.4.16'
+    project.ext.commonsIoCxfVersion = '1.3.1'
+
+
+
+
+    task allDeps(type: DependencyReportTask) {}
+
+
+    task sourcesJar(type: Jar, dependsOn: classes) {
+        archiveClassifier.set('sources')
+        from sourceSets.main.allSource
+    }
+
+    /* task gitCheck  {
+        doLast {
+            p = 'git status --porcelain'.execute()
+            p.waitFor()
+            def st = p.text.trim()
+            if(!st.isEmpty()){
+                //    throw new RuntimeException('git status non empty: '+st)
+            }
+
+            ('git tag -a v'+ver+' -m build-'+ver).execute().waitFor()
+            ('git push --tags').execute().waitFor()
+        }
+    } */
+
+
+    project.artifacts {
+        archives sourcesJar
+    }
+
+    project.jar {
+        manifest {
+            attributes(
+                'Project-Name': project.name,
+                'Project-Version': project.version,
+                //'Build-Time': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+            )
+        }
+    }
+
+    project.buildscript {
+        repositories {
+            mavenCentral()
+            maven {
+                url 'https://jitpack.io'
+            }
+        }
+
+        dependencies {
+            classpath 'com.gratex.bl:metaCompiler11plugin:1.0.17'
+            classpath group: 'org.javassist', name: 'javassist', version: '3.29.2-GA'
+        }
+    }
+
+    //project.uploadArchives.dependsOn gitCheck
+
+    project.java.sourceCompatibility = JavaVersion.VERSION_21
+    project.java.targetCompatibility = JavaVersion.VERSION_21
+
+//    tasks.withType(ScalaCompile) {
+//        project.sourceCompatibility = 1.8
+//    }
+
+    project.repositories {
+        mavenCentral()
+        maven {
+            url('https://repo1.maven.org/maven2/')
+        }
+        maven {
+            url('https://maven.scijava.org/content/repositories/public/')
+        }
+    }
+}

@@ -1,0 +1,20 @@
+
+apply plugin: 'java'
+//apply plugin: 'maven'
+apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(":mongo-sql")
+    implementation group: 'org.apache.groovy', name: 'groovy-json', version: project.groovyVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+tasks.test {
+    useJUnitPlatform()
+}

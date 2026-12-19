@@ -1,0 +1,32 @@
+
+apply plugin: 'scala'
+//apply plugin: 'groovy'
+
+sourceSets.main.java.srcDirs = []
+sourceSets.main.scala.srcDirs += ["src/main/java"]
+
+dependencies {
+    api project(":interfaces")
+    api group: 'org.scala-lang', name: 'scala3-library_3', version: project.scalaVersion
+
+    api group: 'org.apache.poi', name: 'poi-ooxml', version: project.poiVersion
+    api group: 'org.apache.commons', name: 'commons-csv', version: project.commonsCsvVersion
+
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: project.mockitoVersion
+    testImplementation group: 'org.scalatest', name: 'scalatest_3', version: project.scalaTestVersion
+
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+    testImplementation group: 'com.oracle.database.jdbc', name: 'ojdbc11', version: '21.5.0.0'
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: project.junitVersion
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters.add("-Xunchecked-java-output-version:21")
+    options.compilerArgs = ["-parameters"]
+}
+
+tasks.test{
+    useJUnitPlatform()
+}

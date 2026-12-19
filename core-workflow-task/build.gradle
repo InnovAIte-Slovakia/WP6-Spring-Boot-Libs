@@ -1,0 +1,19 @@
+
+apply plugin: 'groovy'
+
+//apply plugin: 'com.gratex.meta.compiler'
+sourceSets.main.java.srcDirs = []
+sourceSets.main.groovy.srcDirs += ["src/main/java"]
+
+if ( project.hasProperty('metaCompilerDir') && project.metaCompilerDir) {
+    metaCompiler {
+        metaSource = project.metaCompilerDir
+        compile = false
+    }
+}
+
+
+dependencies {
+    api project(":core-workflow")
+}
+

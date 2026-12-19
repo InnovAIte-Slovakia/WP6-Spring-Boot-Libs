@@ -1,0 +1,20 @@
+
+apply plugin: 'java'
+
+dependencies {
+    implementation 'commons-io:commons-io:2.6'
+    implementation 'org.openoffice:juh:4.1.2'
+    implementation 'org.openoffice:ridl:4.1.2'
+    implementation 'org.openoffice:unoil:4.1.2'
+
+    compileOnly 'commons-cli:commons-cli:1.4'
+    compileOnly 'org.json:json:20171018'
+
+    testImplementation 'commons-cli:commons-cli:1.4'
+    testImplementation 'org.json:json:20171018'
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: project.junitVersion
+}
+
+tasks.named('test') {
+    enabled = false
+}
